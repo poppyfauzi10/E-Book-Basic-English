@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 3: Descriptive Text – Generic Structure and Kinds | Basic English | Poppy Fauziah Syafitri, M.Pd</title>
+<meta name="description" content="Materi Pertemuan 3 buku Basic English: Descriptive Text – Generic Structure and Kinds.">
+<style>
+  :root{
+    --primary:#0f766e; --primary-dark:#115e59; --accent:#f59e0b;
+    --bg:#f8fafc; --card:#ffffff; --text:#1e293b; --muted:#64748b;
+    --line:#e2e8f0; --radius:16px; --ok:#16a34a; --bad:#dc2626;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Segoe UI',system-ui,-apple-system,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+  a{color:var(--primary);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .container{max-width:960px;margin:0 auto;padding:0 20px}
+  header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  nav{display:flex;align-items:center;justify-content:space-between;height:62px}
+  .logo{font-weight:800;color:var(--primary-dark);font-size:1.02rem}
+  .logo span{color:var(--accent)}
+  .nav-links{display:flex;gap:18px;font-size:.9rem;font-weight:600}
+  .nav-links a:hover{color:var(--primary)}
+  .btn-beranda{background:var(--primary);color:#fff!important;padding:8px 16px;border-radius:999px}
+  .btn-beranda:hover{background:var(--primary-dark)}
+  .hero{background:linear-gradient(135deg,#134e4a 0%,var(--primary) 55%,#059669 100%);color:#fff;padding:70px 0 60px;text-align:center}
+  .hero .badge{display:inline-block;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.35);padding:6px 16px;border-radius:999px;font-size:.8rem;font-weight:700;letter-spacing:1px;margin-bottom:18px}
+  .hero h1{font-size:2.5rem;line-height:1.2;margin-bottom:10px}
+  .hero .sub{font-style:italic;font-size:1.15rem;color:#a7f3d0;max-width:720px;margin:0 auto 26px}
+  .hero-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-block;padding:12px 24px;border-radius:12px;font-weight:700;transition:.2s;border:none;cursor:pointer;font-size:.95rem}
+  .btn:hover{text-decoration:none;transform:translateY(-2px)}
+  .btn-primary{background:var(--accent);color:#1e293b}
+  .btn-ghost{border:2px solid rgba(255,255,255,.6);color:#fff}
+  .btn-ghost:hover{background:rgba(255,255,255,.12)}
+  main{padding:50px 0}
+  section.block{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:34px;margin-bottom:30px;box-shadow:0 4px 16px rgba(0,0,0,.04)}
+  h2.sec-title{color:var(--primary-dark);font-size:1.5rem;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid var(--accent);display:inline-block}
+  h3{color:var(--primary-dark);margin:22px 0 10px;font-size:1.12rem}
+  p{margin-bottom:12px}
+  ul,ol{margin:0 0 14px 24px}
+  li{margin-bottom:6px}
+  .lead{font-size:1.02rem;color:#334155}
+  .box{border-radius:12px;padding:20px 22px;margin:18px 0;border-left:6px solid var(--primary)}
+  .box h4{margin-bottom:8px;font-size:1rem}
+  .box-konsep{background:#f0fdfa;border-color:var(--primary)}
+  .box-kasus{background:#fffbeb;border-color:var(--accent)}
+  .box-refleksi{background:#eff6ff;border-color:#2563eb}
+  .box-tips{background:#f0fdf4;border-color:#16a34a}
+  .box-waspada{background:#fef2f2;border-color:#dc2626}
+  .box-ref{background:#f8fafc;border-color:#64748b}
+  .tbl-wrap{overflow-x:auto;margin:16px 0}
+  table{width:100%;border-collapse:collapse;background:#fff;font-size:.9rem}
+  th,td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+  th{background:var(--primary);color:#fff;font-weight:700}
+  tbody tr:nth-child(even){background:#f1f5f9}
+  td.center,th.center{text-align:center}
+  .tag-ok{color:var(--ok);font-weight:700}
+  .tag-bad{color:var(--bad);font-weight:700}
+  .video-card{background:#0f172a;color:#e2e8f0;border-radius:12px;padding:22px;text-align:center;margin:18px 0}
+  .video-card .play{font-size:2rem}
+  .sample-text{background:#f8fafc;border:2px solid var(--primary);border-radius:12px;padding:22px;margin:16px 0;font-family:Georgia,serif;font-size:.95rem;line-height:1.8}
+  .sample-text h4{font-family:'Segoe UI',sans-serif;color:var(--primary-dark);margin-bottom:10px}
+  .sample-text .label{display:inline-block;background:var(--primary);color:#fff;padding:3px 10px;border-radius:999px;font-size:.75rem;font-weight:700;margin-right:6px}
+  .sample-text .label.desc{background:var(--accent);color:#1e293b}
+  .foot-nav{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:34px 0}
+  .foot-nav a{background:var(--card);border:1px solid var(--line);padding:12px 18px;border-radius:12px;font-weight:700}
+  .foot-nav a:hover{border-color:var(--primary);text-decoration:none}
+  footer.site{background:#0f172a;color:#94a3b8;padding:34px 0;text-align:center;font-size:.88rem;margin-top:50px}
+  footer.site a{color:#5eead4}
+  footer.site .quote{font-style:italic;color:#e2e8f0;margin-top:12px}
+  .quiz{background:var(--card);border:2px solid var(--primary);border-radius:var(--radius);padding:30px;margin-top:40px}
+  .quiz-head{text-align:center;margin-bottom:6px}
+  .quiz-head h2{color:var(--primary-dark);font-size:1.4rem}
+  .quiz-meta{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:14px 0 20px}
+  .quiz-meta span{background:#f1f5f9;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:.82rem;font-weight:600;color:var(--muted)}
+  .warn{background:#fef2f2;border:1px solid #fecaca;color:#991b1b;border-radius:10px;padding:12px 16px;font-size:.88rem;margin-bottom:18px;text-align:center}
+  fieldset{border:1px solid var(--line);border-radius:12px;padding:20px;margin-bottom:22px}
+  legend{font-weight:800;color:var(--primary-dark);padding:0 10px;font-size:1rem}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .field label{display:block;font-weight:600;font-size:.86rem;margin-bottom:5px;color:#334155}
+  .field input,.field select,.field textarea{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:8px;font:inherit;background:#fff}
+  .field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--primary);border-color:transparent}
+  .field .req{color:var(--bad)}
+  .q{margin-bottom:16px;padding:14px;border:1px solid var(--line);border-radius:10px;background:#fafafa}
+  .q .qtext{font-weight:600;margin-bottom:10px}
+  .q .opt{display:flex;align-items:flex-start;gap:8px;padding:7px 10px;border-radius:8px;cursor:pointer;transition:.15s}
+  .q .opt:hover{background:#f0fdfa}
+  .q .opt input{margin-top:4px;accent-color:var(--primary)}
+  .q.correct{border-color:var(--ok);background:#f0fdf4}
+  .q.wrong{border-color:var(--bad);background:#fef2f2}
+  .q .answer-note{display:none;font-size:.85rem;margin-top:8px;font-weight:600}
+  .q.correct .answer-note,.q.wrong .answer-note{display:block}
+  textarea{min-height:90px;resize:vertical}
+  .result-box{display:none;background:#0f172a;color:#fff;border-radius:12px;padding:24px;margin:20px 0;text-align:center}
+  .result-box.show{display:block}
+  .result-box .big{font-size:2.6rem;font-weight:800;color:var(--accent)}
+  .result-box .pred{font-size:1.1rem;margin:6px 0 14px}
+  .result-list{text-align:left;max-width:520px;margin:0 auto;font-size:.88rem}
+  .result-list li{margin-bottom:4px}
+  .banner{display:none;border-radius:10px;padding:14px 18px;margin:14px 0;font-weight:600;text-align:center}
+  .banner.ok{display:block;background:#f0fdf4;border:1px solid #bbf7d0;color:#166534}
+  .banner.err{display:block;background:#fef2f2;border:1px solid #fecaca;color:#991b1b}
+  .quiz-actions{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:18px}
+  .btn-send{background:var(--primary);color:#fff}
+  .btn-send:hover{background:var(--primary-dark)}
+  .btn-dl{background:#1e293b;color:#fff}
+  .btn-mail{background:var(--accent);color:#1e293b}
+  .btn-reset{background:#e2e8f0;color:#1e293b}
+  @media(max-width:700px){
+    .grid2{grid-template-columns:1fr}
+    .nav-links{display:none}
+    .hero h1{font-size:1.8rem}
+    section.block{padding:22px}
+  }
+</style>
+</head>
+<body>
+<header><div class="container"><nav>
+  <div class="logo">Basic<span>English</span> 📘</div>
+  <div class="nav-links">
+    <a href="index.html">Beranda</a><a href="index.html#about">Tentang</a><a href="index.html#toc">Daftar Isi</a><a href="index.html#author">Penulis</a><a href="index.html#cta" class="btn-beranda">Pesan Buku</a>
+  </div>
+</nav></div></header>
+
+<section class="hero"><div class="container">
+  <span class="badge">📌 PERTEMUAN 3 DARI 16 • BAB 1: FONDASI</span>
+  <h1>Descriptive Text: Generic Structure and Kinds</h1>
+  <p class="sub">Membongkar Kerangka Identification–Description dan Ragam Objek Teks Deskriptif<br><em>Basic English: Descriptive, Narrative, and Procedure Text</em></p>
+  <div class="hero-actions">
+    <a href="index.html" class="btn btn-ghost">← Kembali ke Daftar Isi</a><a href="#pendahuluan" class="btn btn-primary">Mulai Membaca</a><a href="4.html" class="btn btn-ghost">Pertemuan Berikutnya →</a>
+  </div>
+</div></section>
+
+<main><div class="container">
+<section class="block" id="pendahuluan">
+<h2 class="sec-title">Pendahuluan</h2>
+<p class="lead">Pada Pertemuan 2, kita sudah memahami <i>apa</i> Descriptive Text dan <i>untuk apa</i> teks ini ditulis. Sekarang saatnya kita masuk ke "kerangka tulang" dan "wajah-wajah" teks deskriptif: <b>generic structure</b> (struktur generik) dan <b>kinds</b> (jenis-jenis objek yang dideskripsikan).</p>
+<p>Mengapa struktur generik penting? Karena dalam pendekatan berbasis genre (<i>Genre-Based Approach</i>), setiap jenis teks memiliki pola organisasi yang khas dan dapat diprediksi. Ketika siswa memahami bahwa Descriptive Text selalu bergerak dari <b>Identification</b> (pengenalan objek) menuju <b>Description</b> (penguraian ciri-ciri), mereka akan lebih mudah <b>membaca</b> (menemukan informasi penting dengan cepat) sekaligus lebih mudah <b>menulis</b> (tidak bingung harus mulai dari mana).</p>
+<p>Di samping itu, Descriptive Text dapat diterapkan pada beragam objek — manusia, tempat, hewan, benda, hingga makanan. Memahami <b>kinds</b> membantu kita memilih detail yang tepat: mendeskripsikan orang tentu berbeda fokusnya dengan mendeskripsikan sebuah lembah. Dalam konteks <b>ABI Center Islamic Boarding School</b>, ragam objek ini sangat dekat dengan keseharian santri: ustadz/ustadzah, masjid dan asrama, hewan ternak di area pesantren, hingga kain sarung dan kitab kuning.</p>
+<div class="box box-konsep"><h4>🔑 Konsep Kunci</h4><p><b>Generic Structure:</b> pola organisasi teks yang baku. Descriptive Text = <b>Identification</b> (memperkenalkan objek tertentu) → <b>Description</b> (menguraian ciri fisik, sifat, kebiasaan, bagian-bagian objek).</p><p><b>Kinds:</b> jenis Descriptive Text berdasarkan objeknya — describing a person, a place, an animal, a thing, dan makanan/produk.</p></div>
+<div class="box box-kasus"><h4>📖 Studi Kasus 1: Teks yang "Kehilangan Tulang"</h4><p>Seorang siswa menulis teks berjudul "My Cat" dengan isi: "I like cats. Cats are mammals. Cats have four legs. They eat fish. Cats are cute." Guru bingung — teks ini sebenarnya <i>Report Text</i> (membahas kucing sebagai kelas umum), bukan <i>Descriptive Text</i> (seharusnya satu kucing spesifik, misalnya kucing siswa itu sendiri). Selain itu, tidak ada Identification yang jelas dan detailnya umum, bukan ciri khas satu objek.</p><p><b>Pembelajaran:</b> tanpa penguasaan struktur generik dan kinds, siswa mudah tergelincir ke teks lain. Kunci Descriptive Text: <b>objek partikular + penguraian ciri</b>.</p></div>
+<div class="box box-refleksi"><h4>💭 Refleksi untuk Santri Indonesia</h4><p>Ambil satu objek di sekitar Anda sekarang — misalnya sajadah di kamar atau pohon mangga di halaman asrama. Jika Anda harus memperkenalkannya dalam satu kalimat (Identification), kalimat apa yang Anda tulis? Jika Anda harus menguraikan cirinya dalam tiga kalimat (Description), ciri apa yang paling khas? Latihan mental singkat ini adalah inti dari pertemuan hari ini.</p></div>
+</section>
+
+<section class="block">
+<h2 class="sec-title">3.1 Struktur Generik: Identification → Description</h2>
+<p>Descriptive Text tersusun atas dua tahap (<i>stages</i>) yang saling melengkapi. Tahap pertama menjawab pertanyaan "<i>what/who is being described?</i>", tahap kedua menjawab "<i>what is it like?</i>".</p>
+<div class="tbl-wrap"><table><thead><tr><th>Tahap</th><th>Fungsi</th><th>Pertanyaan Pemandu</th><th>Tanda Kebahasaan</th><th>Contoh Kalimat</th></tr></thead><tbody>
+<tr><td><b>1. Identification</b></td><td>Memperkenalkan objek partikular yang akan dideskripsikan; menetapkan "siapa/apa" yang menjadi fokus</td><td>Siapa/apa yang saya deskripsikan? Mengapa objek ini penting bagi saya?</td><td>Simple Present, kalimat pembuka langsung, nama objek disebut eksplisit</td><td>"I have a cat named Mochi." / "Ngarai Sianok is a famous valley in West Sumatra."</td></tr>
+<tr><td><b>2. Description</b></td><td>Menguraikan ciri-ciri objek: penampilan, sifat, kebiasaan, bagian-bagian, suasana, dan kesan penulis</td><td>Seperti apa bentuknya? Bagaimana sifatnya? Apa yang khas darinya?</td><td>Adjective, noun phrase, linking verb (is/has/looks), sensory detail</td><td>"He has thick orange fur and golden eyes." / "The valley is covered with thin mist in the morning."</td></tr>
+</tbody></table></div>
+<h3>Contoh Teks Utuh dengan Penanda Struktur</h3>
+<div class="sample-text"><h4>📝 Contoh 1: "My Father"</h4><p><span class="label">Identification</span>I would like to tell you about my father. His name is Pak Hasan, and he is the most respected man in our family.</p><p><span class="label desc">Description</span>He is a man of about fifty years old. He is tall and slightly thin, with deep wrinkles around his eyes that appear whenever he smiles. His hands are rough from years of farming, yet they are the gentlest hands I know.</p><p><span class="label desc">Description</span>My father is a patient and honest person. Every morning after Subuh, he reads the Quran and reminds us to be kind to others. He never raises his voice when he is angry; instead, he stays silent until he calms down. I love my father because he teaches me that real strength lies in gentleness.</p></div>
+<p><b>Analisis singkat:</b> Paragraf pertama adalah Identification karena memperkenalkan objek partikular ("my father, Pak Hasan"). Dua paragraf berikutnya adalah Description karena menguraikan ciri fisik (tall, thin, wrinkles, rough hands), sifat (patient, honest), kebiasaan (reads the Quran after Subuh), dan kesan penulis (real strength lies in gentleness).</p>
+<div class="box box-tips"><h4>💡 Tips Menulis Identification yang Kuat</h4><ul><li>Sebutkan objek secara spesifik dan langsung (nama, hubungan dengan penulis, lokasi).</li><li>Sisipkan satu "hook" emosional: mengapa objek ini layak dideskripsikan.</li><li>Cukup 1–3 kalimat; jangan menghabiskan seluruh paragraf untuk cerita latar.</li><li>Hindari membuka dengan definisi umum ("A father is a man who...") — itu ciri Report, bukan Descriptive.</li></ul></div>
+</section>
+
+<section class="block">
+<h2 class="sec-title">3.2 Kinds of Descriptive Text: Ragam Objek, Ragam Fokus</h2>
+<p>Berdasarkan objek yang dideskripsikan, Descriptive Text umumnya dibagi menjadi beberapa kinds berikut. Perhatikan bahwa <b>strukturnya tetap sama</b> (Identification → Description); yang berbeda adalah <b>aspek detail</b> yang diutamakan.</p>
+<div class="tbl-wrap"><table><thead><tr><th>Kind</th><th>Aspek yang Diutamakan</th><th>Contoh Topik</th><th>Adjective yang Sering Muncul</th></tr></thead><tbody>
+<tr><td><b>1. Describing a Person</b></td><td>Penampilan fisik, kepribadian, kebiasaan, prestasi, hubungan dengan penulis</td><td>"My Mother", "My Favorite Ustadz", "A Local Hero"</td><td>kind, diligent, tall, gentle, wise</td></tr>
+<tr><td><b>2. Describing a Place</b></td><td>Lokasi, bentuk/landscape, suasana, aktivitas, sejarah tempat</td><td>"Ngarai Sianok", "The Old Mosque", "My Dormitory Room"</td><td>peaceful, spacious, historic, green</td></tr>
+<tr><td><b>3. Describing an Animal</b></td><td>Ciri fisik, perilaku/kebiasaan, makanan, hubungan dengan pemilik</td><td>"My Cat Mochi", "Our School's Guard Dog"</td><td>fluffy, playful, loyal, cute</td></tr>
+<tr><td><b>4. Describing a Thing</b></td><td>Bentuk, ukuran, warna, bahan, fungsi, nilai sejarah/sentimental</td><td>"My Batik Shirt", "My Grandfather's Watch"</td><td>ancient, hand-made, shiny, precious</td></tr>
+<tr><td><b>5. Describing Food</b></td><td>Rasa, aroma, tekstur, tampilan, cara penyajian</td><td>"Rendang", "My Favorite Snack"</td><td>spicy, savory, crispy, fragrant</td></tr>
+</tbody></table></div>
+<h3>Contoh Teks per Kind</h3>
+<div class="sample-text"><h4>📝 Kind: Place — "Ngarai Sianok"</h4><p><span class="label">Identification</span>Ngarai Sianok is one of the most famous natural wonders in West Sumatra, Indonesia. It is a huge and beautiful valley located not far from Bukittinggi.</p><p><span class="label desc">Description</span>The valley stretches about fifteen kilometers with steep green walls on both sides. A calm river called Batang Sianok flows along the bottom of the canyon. In the morning, thin mist covers the valley like a white blanket, and the fresh mountain air makes every visitor feel relaxed. Birds sing among the trees, and the sound of the river fills the air. Standing on the viewing deck, I always feel small in front of Allah's great creation.</p></div>
+<div class="sample-text"><h4>📝 Kind: Animal — "My Cat, Mochi"</h4><p><span class="label">Identification</span>I have a lovely cat named Mochi. He is a fluffy orange cat, and he has lived with us for three years.</p><p><span class="label desc">Description</span>Mochi has thick orange fur with white patches on his chest and paws. His eyes are round and golden, and they shine brightly at night. He is a playful but lazy cat. In the morning, he runs around the garden chasing butterflies, but after lunch he sleeps for hours on the sofa. His favorite food is steamed fish, and he always purrs loudly when I pet him behind his ears. Mochi is not just a pet; he is a member of our family.</p></div>
+<div class="sample-text"><h4>📝 Kind: Thing — "My Batik Shirt"</h4><p><span class="label">Identification</span>Let me tell you about a special thing I own. It is a hand-drawn batik shirt given by my grandfather.</p><p><span class="label desc">Description</span>The shirt is made of fine cotton and feels soft and cool on the skin. Its color is deep brown with gold patterns of the "Kawung" motif, which symbolizes honesty and self-control. Small white flowers are drawn along the sleeves, and the shirt smells faintly of wax and spices. I always wear it during Eid and important school events. Every time I put it on, I remember my grandfather's advice to keep our culture alive.</p></div>
+<div class="box box-kasus"><h4>📖 Studi Kasus 2: Salah Memilih Aspek Deskripsi</h4><p>Seorang siswa diminta mendeskripsikan "The School Mosque" (Place). Namun tulisannya justru berisi: "Last Friday, we held a competition in the mosque. I won first place. I was so happy..." — ini adalah <b>Recount Text</b> (menceritakan pengalaman), bukan Description.</p><p><b>Pembelajaran:</b> kind "Place" menuntut penguraian ciri tempat (bangunan, suasana, fungsi), bukan urutan peristiwa. Siswa perlu membedakan: <i>menggambarkan seperti apa</i> vs <i>menceritakan apa yang terjadi</i>.</p></div>
+</section>
+
+<section class="block">
+<h2 class="sec-title">3.3 Cara Menganalisis Generic Structure (Langkah demi Langkah)</h2>
+<p>Keterampilan menganalisis struktur sangat dibutuhkan untuk soal reading comprehension: menemukan gagasan utama, fungsi paragraf, dan informasi tersirat. Berikut langkah sistematisnya:</p>
+<ol><li><b>Baca judul dan paragraf pertama.</b> Temukan objek partikular (nama orang/tempat/benda). Jika ada → itu <b>Identification</b>.</li><li><b>Tandai kalimat kunci tiap paragraf.</b> Kalimat yang menyebut ciri ("has", "is", "with", adjective) menandakan <b>Description</b>.</li><li><b>Klasifikasikan jenis detail.</b> Buat kolom: fisik / sifat / kebiasaan / bagian / suasana / kesan.</li><li><b>Periksa tense.</b> Simple Present mendominasi → konsisten dengan Descriptive Text.</li><li><b>Uji ke-partikular-an.</b> Jika objek dibahas sebagai kelas umum ("cats are mammals"), curigai itu Report Text.</li></ol>
+<div class="tbl-wrap"><table><thead><tr><th>Clue (Petunjuk)</th><th>Menandakan</th><th>Contoh</th></tr></thead><tbody>
+<tr><td>Nama objek + hubungan dengan penulis ("my", "our", "I would like to tell you about...")</td><td>Identification</td><td>"I would like to tell you about my grandmother."</td></tr>
+<tr><td>Daftar ciri: bentuk, warna, ukuran, sifat</td><td>Description</td><td>"She is short, has gray hair, and always smiles."</td></tr>
+<tr><td>Kata kerja penghubung &amp; kepemilikan: is, has, with</td><td>Description</td><td>"The mosque has a white dome."</td></tr>
+<tr><td>Detail panca indera</td><td>Description</td><td>"The air smells of frangipani."</td></tr>
+<tr><td>Urutan waktu peristiwa (yesterday, then, after that)</td><td>❌ Bukan Descriptive (Recount/Narrative)</td><td>"Then we went home."</td></tr>
+</tbody></table></div>
+</section>
+
+<section class="block">
+<h2 class="sec-title">3.4 Teori Pendukung: Mengapa Strukturnya Demikian?</h2>
+<h3>3.4.1 Systemic Functional Linguistics — Relational Processes (Halliday, 1994)</h3>
+<p>Dalam <i>Systemic Functional Grammar</i>, description dibangun terutama oleh <b>attributive relational clauses</b> — kalimat yang menyematkan atribut pada carrier: "<i>She (carrier) is kind (attribute)</i>". Bandingkan dengan <b>identifying clauses</b> yang lebih khas pada Identification: "<i>She is my mother</i>" (menetapkan identitas). Inilah dasar linguistik mengapa teks deskriptif bergerak dari <i>identifying</i> ke <i>attributive</i>.</p>
+<h3>3.4.2 Genre-Based Approach (Martin &amp; Rose, 2008; Knapp &amp; Watkins, 2005)</h3>
+<p>Genre dipandang sebagai "proses sosial berorientasi tujuan" yang diwujudkan lewat struktur bertahap. Tahap <b>Identification → Description</b> adalah konvensi genre deskriptif yang diajarkan melalui siklus: <i>building knowledge of the field → modeling → joint construction → independent construction</i>. Contoh teks pada bagian 3.2 berfungsi sebagai <i>modeling text</i>.</p>
+<h3>3.4.3 Schema Theory dalam Membaca (Carrell, 1983)</h3>
+<p>Bagian Identification mengaktifkan <b>content schema</b> pembaca (bayangan awal tentang objek), sehingga detail pada Description lebih mudah diproses dan diingat. Itulah sebabnya Identification yang jelas membuat teks terasa "mengalir".</p>
+<div class="box box-ref"><h4>📚 Referensi Teoretis</h4><p>Halliday, M.A.K. (1994). <i>An Introduction to Functional Grammar</i> (2nd ed.). Edward Arnold. • Martin, J.R. &amp; Rose, D. (2008). <i>Genre Relations: Modeling Pedagogy</i>. Equinox. • Knapp, P. &amp; Watkins, M. (2005). <i>Genre, Text, Grammar</i>. UNSW Press. • Anderson, M. &amp; Anderson, K. (1997). <i>Text Types in English</i>. Macmillan. • Gerot, L. &amp; Wignell, P. (1994). <i>Making Sense of Functional Grammar</i>. Antepod.</p></div>
+<div class="video-card"><div class="play">🎬</div><p><b>Video: Generic Structure of Descriptive Text</b></p><p style="font-size:.85rem;color:#94a3b8">Penjelasan tahap Identification–Description beserta contoh penerapannya — Sumber: Youtube / Kanal Pendidikan Bahasa Inggris</p></div>
+</section>
+
+<section class="block">
+<h2 class="sec-title">3.5 Kesalahan Umum &amp; Cara Mengatasinya</h2>
+<div class="tbl-wrap"><table><thead><tr><th>Kesalahan</th><th>Gejala dalam Teks</th><th>Solusi</th></tr></thead><tbody>
+<tr><td>Identification terlalu panjang</td><td>Paragraf pembuka berisi cerita masa kecil, bukan pengenalan objek</td><td>Ringkas Identification jadi 1–3 kalimat; pindahkan latar ke Description bila relevan</td></tr>
+<tr><td>Menyerupai Report</td><td>Objek dibahas umum ("Rendang is a food from Sumatra...") tanpa kepartikularan</td><td>Pilih satu rendang spesifik: "My mother's rendang" dengan detail rasa &amp; kenangan</td></tr>
+<tr><td>Menyerupai Recount/Narrative</td><td>Muncul urutan peristiwa &amp; konflik</td><td>Ganti kata kerja peristiwa dengan kata kerja keadaan (is, has, looks)</td></tr>
+<tr><td>Detail tidak terorganisir</td><td>Deskripsi melompat-lompat tanpa pola</td><td>Gunakan urutan: fisik → sifat/kebiasaan → kesan penulis</td></tr>
+<tr><td>Tense tidak konsisten</td><td>Campur present &amp; past tanpa alasan</td><td>Kunci pada Simple Present untuk ciri yang berlaku umum</td></tr>
+</tbody></table></div>
+<div class="box box-waspada"><h4>⚠️ Catatan Penting</h4><p>Struktur generik adalah <b>pola, bukan penjara</b>. Dalam praktik menulis kreatif, jumlah paragraf Description bisa lebih dari satu. Namun untuk keperluan ujian dan latihan dasar, pola dua-tahap (Identification → Description) adalah acuan yang harus dikuasai lebih dulu.</p></div>
+</section>
+
+<section class="block">
+<h2 class="sec-title">Kesimpulan</h2>
+<p>Struktur generik Descriptive Text terdiri dari dua tahap: <b>Identification</b> yang memperkenalkan objek partikular, dan <b>Description</b> yang menguraikan ciri-cirinya — penampilan, sifat, kebiasaan, bagian, suasana, hingga kesan penulis. Kedua tahap ini dapat dijelaskan secara linguistik melalui <i>identifying</i> dan <i>attributive relational clauses</i> (Halliday, 1994) serta melalui teori genre (Martin &amp; Rose, 2008).</p>
+<p>Berdasarkan kinds-nya, Descriptive Text dapat menggambarkan <b>person, place, animal, thing,</b> dan <b>food</b>. Strukturnya tetap sama, tetapi aspek detail yang diutamakan berbeda sesuai objek. Keterampilan menganalisis struktur — menemukan Identification, menandai Description, dan membedakan dari Report/Recount — adalah kunci membaca pemahaman sekaligus fondasi menulis mandiri.</p>
+<p><b>Penutup:</b> pada Pertemuan 4, kita akan mempraktikkan seluruh teori ini: menemukan informasi penting dari teks deskriptif dan menulis teks deskriptif karya kita sendiri. <i>Keep observing — the world is full of things worth describing!</i></p>
+<div class="box box-ref"><h4>📚 Daftar Pustaka</h4><p style="font-size:.88rem">Anderson, M. &amp; Anderson, K. (1997). <i>Text Types in English</i>. Macmillan.<br>Carrell, P. L. (1983). Some Issues in Studying the Role of Schemas in Reading. <i>Reading in a Foreign Language</i>, 1(1), 84-94.<br>Gerot, L. &amp; Wignell, P. (1994). <i>Making Sense of Functional Grammar</i>. Antepod.<br>Halliday, M.A.K. (1994). <i>An Introduction to Functional Grammar</i> (2nd ed.). Edward Arnold.<br>Knapp, P. &amp; Watkins, M. (2005). <i>Genre, Text, Grammar</i>. UNSW Press.<br>Martin, J.R., &amp; Rose, D. (2008). <i>Genre Relations: Modeling Pedagogy</i>. Equinox.<br>Syafitri, P. F. (2026). <i>Basic English: Descriptive, Narrative, and Procedure Text</i>. ABI Center Press.</p></div>
+</section>
+
+<section class="quiz" id="quiz">
+<div class="quiz-head"><h2>📋 Uji Formatif 3: Descriptive Text – Generic Structure and Kinds</h2><div class="quiz-meta"><span>📝 Bagian A: PG 10 soal (skor 10/soal)</span><span>✍️ Bagian B: Essay 5 soal (skor 20/soal)</span><span>📚 Materi: Struktur generik, kinds, cara menganalisis, teori pendukung</span></div><div class="warn">⚠️ Mohon lengkapi semua data dan jawaban terlebih dahulu! Jawaban terkirim ke email pengajar sebagai pesan baru yang terformat rapi.</div></div>
+<form id="examForm" action="https://formsubmit.co/poppyfauziah2906@gmail.com" method="POST">
+<input type="hidden" name="_subject" value="📋 Hasil Uji Formatif Pertemuan 3 – Basic English"><input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false"><input type="hidden" name="_honey" style="display:none"><input type="hidden" name="Skor_PG_(Otomatis)" id="skorPG" value=""><input type="hidden" name="Predikat_PG" id="predikat" value=""><input type="hidden" name="Jumlah_Benar" id="benar" value="">
+<fieldset><legend>📋 Data Peserta</legend><div class="grid2">
+<div class="field"><label>Nama Lengkap <span class="req">*</span></label><input type="text" name="Nama" id="fNama" placeholder="Nama lengkap Anda" required></div>
+<div class="field"><label>NIS / ID Santri <span class="req">*</span></label><input type="text" name="NIS_ID" id="fNIS" placeholder="Misal: 2026-ABI-017" required></div>
+<div class="field"><label>Institusi / Asrama <span class="req">*</span></label><select name="Institusi" id="fInstitusi" required><option value="">— Pilih —</option><option>ABI Center Islamic Boarding School</option><option>Sekolah Umum (SMP/SMA/SMK)</option><option>Madrasah (MTs/MA)</option><option>Pesantren Lain</option><option>Umum / Belajar Mandiri</option></select></div>
+<div class="field"><label>Program / Kelas <span class="req">*</span></label><select name="Program" id="fProgram" required><option value="">— Pilih —</option><option>Program Tahap Dasar (Beginner)</option><option>Program Tahap Menengah (Intermediate)</option><option>Kelas X</option><option>Kelas XI</option><option>Kelas XII</option><option>Umum / Mandiri</option></select></div>
+<div class="field"><label>Email (untuk balasan) <span class="req">*</span></label><input type="email" name="email" id="fEmail" placeholder="email@anda.com" required></div>
+<div class="field"><label>Tanggal Ujian <span class="req">*</span></label><input type="date" name="Tanggal" id="fTanggal" required></div>
+<div class="field"><label>Level Bahasa Inggris Saat Ini</label><select name="Level"><option>Beginner (Pemula)</option><option>Intermediate (Menengah)</option><option>Advanced (Mahir)</option></select></div>
+<div class="field"><label>Motivasi Utama Belajar</label><select name="Motivasi"><option>Nilai akademik / ujian</option><option>Komunikasi sehari-hari (English Day)</option><option>Karier &amp; masa depan</option><option>Memahami kitab &amp; konten islami berbahasa Inggris</option><option>Traveling &amp; pergaulan global</option><option>Lainnya</option></select></div>
+</div></fieldset>
+<fieldset><legend>📋 Bagian A – Pilihan Ganda</legend>
+<div class="q" data-q="pg1"><div class="qtext">1. Struktur generik Descriptive Text terdiri dari...</div><label class="opt"><input type="radio" name="pg1" value="a"><span>a. Orientation → Complication → Resolution</span></label><label class="opt"><input type="radio" name="pg1" value="b"><span>b. Goal → Materials → Steps</span></label><label class="opt"><input type="radio" name="pg1" value="c"><span>c. Identification → Description</span></label><label class="opt"><input type="radio" name="pg1" value="d"><span>d. Thesis → Arguments → Reiteration</span></label><div class="answer-note"></div></div>
+<div class="q" data-q="pg2"><div class="qtext">2. Fungsi utama bagian Identification adalah...</div><label class="opt"><input type="radio" name="pg2" value="a"><span>a. Menggambarkan ciri fisik objek secara rinci</span></label><label class="opt"><input type="radio" name="pg2" value="b"><span>b. Memperkenalkan objek partikular yang akan dideskripsikan</span></label><label class="opt"><input type="radio" name="pg2" value="c"><span>c. Menyimpulkan seluruh isi teks</span></label><label class="opt"><input type="radio" name="pg2" value="d"><span>d. Menyampaikan pesan moral</span></label><div class="answer-note"></div></div>
+<div class="q" data-q="pg3"><div class="qtext">3. Paragraf: "She has long curly hair, bright brown eyes, and a warm smile. Her voice is soft." termasuk bagian...</div><label class="opt"><input type="radio" name="pg3" value="a"><span>a. Description</span></label><label class="opt"><input type="radio" name="pg3" value="b"><span>b. Identification</span></label><label class="opt"><input type="radio" name="pg3" value="c"><span>c. Complication</span></label><label class="opt"><input type="radio" name="pg3" value="d"><span>d. Resolution</span></label><div class="answer-note"></div></div>
+<div class="q" data-q="pg4"><div class="qtext">4. Berikut yang BUKAN termasuk kinds Descriptive Text berdasarkan objeknya adalah...</div><label class="opt"><input type="radio" name="pg4" value="a"><span>a. Describing a person</span></label><label class="opt"><input type="radio" name="pg4" value="b"><span>b. Describing a place</span></label><label class="opt"><input type="radio" name="pg4" value="c"><span>c. Describing an animal</span></label><label class="opt"><input type="radio" name="pg4" value="d"><span>d. Describing how to operate a machine</span></label><div class="answer-note"></div></div>
+<div class="q" data-q="pg5"><div class="qtext">5. Kalimat "I would like to tell you about my pet rabbit, Snowy." dalam teks berfungsi sebagai...</div><label class="opt"><input type="radio" name="pg5" value="a"><span>a. Identification</span></label><label class="opt"><input type="radio" name="pg5" value="b"><span>b. Description</span></label><label class="opt"><input type="radio" name="pg5" value="c"><span>c. Conclusion</span></label><label class="opt"><input type="radio" name="pg5" value="d"><span>d. Evaluation</span></label><div class="answer-note"></div></div>
+<div class="q" data-q="pg6"><div class="qtext">6. Teks yang mendeskripsikan "Ngarai Sianok" sebagai objek wisata termasuk kind...</div><label class="opt"><input type="radio" name="pg6" value="a"><span>a. Person</span></label><label class="opt"><input type="radio" name="pg6" value="b"><span>b. Place</span></label><label class="opt"><input type="radio" name="pg6" value="c"><span>c. Animal</span></label><label class="opt"><input type="radio" name="pg6" value="d"><span>d. Thing</span></label><div class="answer-note"></div></div>
+<div class="q" data-q="pg7"><div class="qtext">7. Agar bagian Description terasa hidup dan spesifik, penulis paling tepat mengandalkan...</div><label class="opt"><input type="radio" name="pg7" value="a"><span>a. Daftar angka statistik</span></label><label class="opt"><input type="radio" name="pg7" value="b"><span>b. Kalimat perintah (imperative)</span></label><label class="opt"><input type="radio" name="pg7" value="c"><span>c. Adjective, noun phrase, dan sensory detail</span></label><label class="opt"><input type="radio" name="pg7" value="d"><span>d. Kata sambung waktu (then, after that)</span></label><div class="answer-note"></div></div>
+<div class="q" data-q="pg8"><div class="qtext">8. Perbedaan fokus deskripsi antara "describing a person" dan "describing an animal" yang paling tepat adalah...</div><label class="opt"><input type="radio" name="pg8" value="a"><span>a. Person menekankan penampilan &amp; kepribadian; animal menekankan ciri fisik, perilaku, dan hubungan dengan pemilik</span></label><label class="opt"><input type="radio" name="pg8" value="b"><span>b. Keduanya identik tanpa perbedaan sama sekali</span></label><label class="opt"><input type="radio" name="pg8" value="c"><span>c. Person hanya boleh mendeskripsikan artis</span></label><label class="opt"><input type="radio" name="pg8" value="d"><span>d. Animal tidak boleh dideskripsikan dengan adjective</span></label><div class="answer-note"></div></div>
+<div class="q" data-q="pg9"><div class="qtext">9. Jika sebuah teks membahas "kucing sebagai hewan mamalia" secara umum dan ilmiah, teks tersebut lebih tepat dikategorikan sebagai...</div><label class="opt"><input type="radio" name="pg9" value="a"><span>a. Narrative Text</span></label><label class="opt"><input type="radio" name="pg9" value="b"><span>b. Report Text</span></label><label class="opt"><input type="radio" name="pg9" value="c"><span>c. Procedure Text</span></label><label class="opt"><input type="radio" name="pg9" value="d"><span>d. Recount Text</span></label><div class="answer-note"></div></div>
+<div class="q" data-q="pg10"><div class="qtext">10. Urutan pengembangan bagian Description untuk objek orang yang paling logis adalah...</div><label class="opt"><input type="radio" name="pg10" value="a"><span>a. Sifat → nama → hobi</span></label><label class="opt"><input type="radio" name="pg10" value="b"><span>b. Alamat → umur → agama</span></label><label class="opt"><input type="radio" name="pg10" value="c"><span>c. Penampilan fisik → sifat &amp; kebiasaan → kesan penulis</span></label><label class="opt"><input type="radio" name="pg10" value="d"><span>d. Kesan penulis → nama → alamat</span></label><div class="answer-note"></div></div>
+</fieldset>
+<fieldset><legend>✍️ Bagian B – Essay</legend>
+<div class="q"><div class="qtext">1. Jelaskan fungsi masing-masing bagian Identification dan Description, disertai contoh kalimat untuk keduanya!</div><textarea name="essay1" id="e1" placeholder="Tuliskan jawaban Anda..."></textarea></div>
+<div class="q"><div class="qtext">2. Pilih satu teks deskriptif pada materi ini, lalu analisis struktur generiknya: tunjukkan mana Identification dan mana Description beserta alasannya!</div><textarea name="essay2" id="e2" placeholder="Tuliskan jawaban Anda..."></textarea></div>
+<div class="q"><div class="qtext">3. Bandingkan karakteristik kinds: person, place, animal, dan thing. Berikan satu contoh topik untuk masing-masing beserta aspek deskripsi yang menonjol!</div><textarea name="essay3" id="e3" placeholder="Tuliskan jawaban Anda..."></textarea></div>
+<div class="q"><div class="qtext">4. Jelaskan perbedaan Descriptive Text tentang objek partikular dengan Report Text tentang kelas objek umum, dan sertakan contoh untuk keduanya!</div><textarea name="essay4" id="e4" placeholder="Tuliskan jawaban Anda..."></textarea></div>
+<div class="q"><div class="qtext">5. Tulislah sebuah Descriptive Text (minimal 120 kata) tentang hewan peliharaan atau benda favoritmu, dengan struktur Identification–Description yang jelas!</div><textarea name="essay5" id="e5" placeholder="Tuliskan jawaban Anda..."></textarea></div>
+</fieldset>
+<div class="result-box" id="resultBox"><div style="font-size:.9rem;color:#94a3b8">SKOR BAGIAN A (PENILAIAN OTOMATIS)</div><div class="big" id="scoreNum">0</div><div class="pred" id="predText">Predikat: -</div><ul class="result-list" id="resultList"></ul><p style="font-size:.8rem;color:#94a3b8;margin-top:12px">* Bagian B (Essay) dinilai manual oleh pengajar dan dikirim bersama email ini.</p></div>
+<div class="banner" id="banner"></div>
+<div class="quiz-actions"><button type="submit" class="btn btn-send" id="btnSend">✉️ KIRIM JAWABAN &amp; LIHAT HASIL</button><button type="button" class="btn btn-dl" id="btnPdf">📥 UNDUH PDF LENGKAP</button><button type="button" class="btn btn-dl" id="btnScore">📊 UNDUH SKOR SAJA</button><button type="button" class="btn btn-mail" id="btnMail">✉️ KIRIM EMAIL PENGAJAR</button><button type="button" class="btn btn-reset" id="btnReset">🔄 MULAI ULANG</button></div>
+</form>
+</section>
+
+<div class="foot-nav"><a href="2.html">← Pertemuan 2: Definition and Purpose</a><a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">↑ Ke Atas</a><a href="4.html">Pertemuan 4: Identifying Information &amp; Creating →</a></div>
+</div></main>
+
+<footer class="site"><div class="container"><p>© 2026 Poppy Fauziah Syafitri, M.Pd — ABI Center Islamic Boarding School</p><p>📧 <a href="mailto:poppyfauziah2906@gmail.com">poppyfauziah2906@gmail.com</a></p><p class="quote">"Learning a language is opening a window to the world — one lesson at a time."</p></div></footer>
+
+<script>
+(function(){
+"use strict";
+const EMAIL="poppyfauziah2906@gmail.com";
+const KEY={pg1:'c',pg2:'b',pg3:'a',pg4:'d',pg5:'a',pg6:'b',pg7:'c',pg8:'a',pg9:'b',pg10:'c'};
+const form=document.getElementById('examForm');
+const banner=document.getElementById('banner');
+function predikat(s){if(s>=85)return 'A (Sangat Memuaskan)';if(s>=75)return 'B (Memuaskan)';if(s>=60)return 'C (Cukup)';if(s>=40)return 'D (Kurang)';return 'E (Sangat Kurang)';}
+function validate(){
+const dataFields=[['fNama','Nama Lengkap'],['fNIS','NIS / ID Santri'],['fInstitusi','Institusi / Asrama'],['fProgram','Program / Kelas'],['fEmail','Email'],['fTanggal','Tanggal Ujian']];
+for(const [id,label] of dataFields){const el=document.getElementById(id);if(!el.value.trim()){alert('⚠️ Mohon lengkapi data peserta: '+label);el.focus();el.scrollIntoView({behavior:'smooth',block:'center'});return false;}}
+for(const q of Object.keys(KEY)){if(!form.querySelector('input[name="'+q+'"]:checked')){alert('⚠️ Mohon jawab seluruh 10 soal pilihan ganda! (Soal nomor '+(Object.keys(KEY).indexOf(q)+1)+' belum dijawab)');const box=document.querySelector('[data-q="'+q+'"]');box.scrollIntoView({behavior:'smooth',block:'center'});box.style.outline='2px solid var(--bad)';setTimeout(()=>box.style.outline='',2000);return false;}}
+for(let i=1;i<=5;i++){const el=document.getElementById('e'+i);if(el.value.trim().length<20){alert('⚠️ Mohon isi Essay nomor '+i+' dengan jawaban yang memadai (minimal 20 karakter)!');el.focus();el.scrollIntoView({behavior:'smooth',block:'center'});return false;}}
+return true;
+}
+function grade(){
+let benar=0,list='';
+Object.keys(KEY).forEach((q,idx)=>{const sel=form.querySelector('input[name="'+q+'"]:checked');const box=document.querySelector('[data-q="'+q+'"]');const note=box.querySelector('.answer-note');const ok=sel&&sel.value===KEY[q];if(ok){benar++;box.classList.add('correct');box.classList.remove('wrong');note.textContent='✅ Benar (+10)';}else{box.classList.add('wrong');box.classList.remove('correct');note.textContent='❌ Salah — kunci: '+KEY[q].toUpperCase();}list+='<li>Soal '+(idx+1)+': '+(ok?'<span style="color:#4ade80">✓ Benar</span>':'<span style="color:#f87171">✗ Salah (kunci '+KEY[q].toUpperCase()+')</span>')+'</li>';});
+const skor=benar*10;
+document.getElementById('scoreNum').textContent=skor;
+document.getElementById('predText').textContent='Predikat: '+predikat(skor)+' | Benar: '+benar+'/10';
+document.getElementById('resultList').innerHTML=list;
+document.getElementById('resultBox').classList.add('show');
+document.getElementById('skorPG').value=skor;document.getElementById('predikat').value=predikat(skor);document.getElementById('benar').value=benar+'/10';
+return {skor,benar};
+}
+form.addEventListener('submit',async function(ev){
+ev.preventDefault();banner.className='banner';banner.textContent='';if(!validate())return;
+const res=grade();document.getElementById('resultBox').scrollIntoView({behavior:'smooth',block:'center'});
+const btn=document.getElementById('btnSend');btn.disabled=true;btn.textContent='⏳ MENGIRIM...';
+try{const fd=new FormData(form);const r=await fetch('https://formsubmit.co/ajax/'+EMAIL,{method:'POST',body:fd});if(!r.ok)throw new Error('HTTP '+r.status);banner.className='banner ok';banner.textContent='✅ Jawaban terkirim ke email pengajar ('+EMAIL+') sebagai pesan baru yang terformat rapi. Skor PG Anda: '+res.skor+'/100. Essay akan dinilai manual.';}
+catch(err){banner.className='banner err';banner.textContent='⚠️ Pengiriman otomatis gagal ('+err.message+'). Hasil tetap tersimpan di layar. Silakan gunakan tombol "Kirim Email Pengajar" atau klik lagi kirim jawaban. (Catatan: pastikan email '+EMAIL+' sudah diaktifkan di formSubmit.co.)';}
+finally{btn.disabled=false;btn.textContent='✉️ KIRIM JAWABAN & LIHAT HASIL';}
+});
+document.getElementById('btnPdf').addEventListener('click',function(){
+if(!validate())return;const res=grade();const nama=document.getElementById('fNama').value;const nis=document.getElementById('fNIS').value;const inst=document.getElementById('fInstitusi').value;const prog=document.getElementById('fProgram').value;const tgl=document.getElementById('fTanggal').value;
+let qHtml='';
+Object.keys(KEY).forEach((q,idx)=>{const sel=form.querySelector('input[name="'+q+'"]:checked');const ok=sel.value===KEY[q];qHtml+='<p><b>PG '+(idx+1)+':</b> '+sel.parentElement.parentElement.querySelector('.qtext').textContent.replace(/^\\d+\\.\\s*/,'')+'<br>Jawaban: <b>'+sel.value.toUpperCase()+'</b> — Kunci: <b>'+KEY[q].toUpperCase()+'</b> — <span style="color:'+(ok?'green':'red')+'">'+(ok?'✓ BENAR (+10)':'✗ SALAH (0)')+'</span></p>';});
+let eHtml='';for(let i=1;i<=5;i++)eHtml+='<p><b>Essay '+i+':</b><br>'+document.getElementById('e'+i).value.replace(/\\n/g,'<br>')+'</p>';
+const w=window.open('','_blank');if(!w){alert('Izinkan pop-up pada browser untuk membuat PDF.');return;}
+w.document.write('<html><head><title>Uji Formatif 3 - '+nama+'</title><style>body{font-family:Arial;padding:30px;max-width:800px;margin:auto}h1,h2{color:#0f766e}table{border-collapse:collapse;width:100%}td,th{border:1px solid #ccc;padding:8px;font-size:14px}</style></head><body>');
+w.document.write('<h1>📋 Uji Formatif 3: Descriptive Text – Generic Structure and Kinds</h1><h3>Basic English: Descriptive, Narrative, and Procedure Text</h3>');
+w.document.write('<table><tr><th>Nama</th><td>'+nama+'</td></tr><tr><th>NIS/ID</th><td>'+nis+'</td></tr><tr><th>Institusi</th><td>'+inst+'</td></tr><tr><th>Program</th><td>'+prog+'</td></tr><tr><th>Tanggal</th><td>'+tgl+'</td></tr><tr><th>Skor PG</th><td>'+res.skor+'/100 ('+res.benar+'/10 benar)</td></tr><tr><th>Predikat PG</th><td>'+predikat(res.skor)+'</td></tr></table>');
+w.document.write('<h2>Bagian A – Pilihan Ganda</h2>'+qHtml+'<h2>Bagian B – Essay (dinilai pengajar)</h2>'+eHtml);
+w.document.write('<hr><p style="color:#666;font-size:12px">Dokumen dihasilkan otomatis dari e-book Basic English — Poppy Fauziah Syafitri, M.Pd | ABI Center Islamic Boarding School</p><script>window.onload=function(){window.print();}<\\/script></body></html>');w.document.close();
+});
+document.getElementById('btnScore').addEventListener('click',function(){
+if(!validate())return;const res=grade();const nama=document.getElementById('fNama').value;const w=window.open('','_blank');if(!w){alert('Izinkan pop-up pada browser untuk mencetak skor.');return;}
+w.document.write('<html><head><title>Skor - '+nama+'</title><style>body{font-family:Arial;display:flex;justify-content:center;padding:40px}.card{border:3px solid #0f766e;border-radius:16px;padding:40px;text-align:center;max-width:420px}h1{color:#0f766e}.big{font-size:3rem;font-weight:800;color:#f59e0b}</style></head><body><div class="card"><h1>SKOR UJI FORMATIF 3</h1><p><b>'+nama+'</b></p><p>Descriptive Text – Generic Structure and Kinds</p><div class="big">'+res.skor+'</div><p>/100 (Bagian A PG)</p><p><b>Predikat: '+predikat(res.skor)+'</b></p><p style="color:#666;font-size:12px">Benar: '+res.benar+'/10 • Essay dinilai manual oleh pengajar<br>Poppy Fauziah Syafitri, M.Pd — ABI Center Islamic Boarding School</p></div><script>window.onload=function(){window.print();}<\\/script></body></html>');w.document.close();
+});
+document.getElementById('btnMail').addEventListener('click',function(){
+if(!validate())return;const res=grade();const nama=document.getElementById('fNama').value;
+const body='HASIL UJI FORMATIF 3 - DESCRIPTIVE TEXT: GENERIC STRUCTURE AND KINDS (Basic English)\\n\\n'+'Nama: '+nama+'\\nNIS/ID: '+document.getElementById('fNIS').value+'\\nInstitusi: '+document.getElementById('fInstitusi').value+'\\nProgram: '+document.getElementById('fProgram').value+'\\nTanggal: '+document.getElementById('fTanggal').value+'\\n\\nSkor PG (Otomatis): '+res.skor+'/100 ('+res.benar+'/10 benar)\\nPredikat: '+predikat(res.skor)+'\\n\\nJawaban Essay:\\n'+[1,2,3,4,5].map(i=>'Essay '+i+': '+document.getElementById('e'+i).value).join('\\n\\n');
+window.location.href='mailto:'+EMAIL+'?subject='+encodeURIComponent('Hasil Uji Formatif 3 – '+nama)+'&body='+encodeURIComponent(body);
+});
+document.getElementById('btnReset').addEventListener('click',function(){
+if(!confirm('Mulai ulang ujian? Semua jawaban akan dihapus.'))return;form.reset();
+document.querySelectorAll('.q').forEach(b=>{b.classList.remove('correct','wrong');const note=b.querySelector('.answer-note');if(note)note.textContent='';});
+document.getElementById('resultBox').classList.remove('show');banner.className='banner';banner.textContent='';
+document.getElementById('skorPG').value='';document.getElementById('predikat').value='';document.getElementById('benar').value='';
+window.scrollTo({top:document.getElementById('quiz').offsetTop-80,behavior:'smooth'});
+});
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 8: UTS – Basic English | Poppy Fauziah Syafitri, M.Pd</title>
+<meta name="description" content="Ujian Tengah Semester (UTS) buku Basic English: Descriptive & Narrative Text.">
+<style>
+  :root{
+    --primary:#0f766e; --primary-dark:#115e59; --accent:#f59e0b;
+    --bg:#f8fafc; --card:#ffffff; --text:#1e293b; --muted:#64748b;
+    --line:#e2e8f0; --radius:16px; --ok:#16a34a; --bad:#dc2626;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Segoe UI',system-ui,-apple-system,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+  a{color:var(--primary);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .container{max-width:960px;margin:0 auto;padding:0 20px}
+  header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  nav{display:flex;align-items:center;justify-content:space-between;height:62px}
+  .logo{font-weight:800;color:var(--primary-dark);font-size:1.02rem}
+  .logo span{color:var(--accent)}
+  .nav-links{display:flex;gap:18px;font-size:.9rem;font-weight:600}
+  .nav-links a:hover{color:var(--primary)}
+  .btn-beranda{background:var(--primary);color:#fff!important;padding:8px 16px;border-radius:999px}
+  .btn-beranda:hover{background:var(--primary-dark)}
+  .hero{background:linear-gradient(135deg,#7f1d1d 0%,#b91c1c 55%,#dc2626 100%);color:#fff;padding:70px 0 60px;text-align:center}
+  .hero .badge{display:inline-block;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.35);padding:6px 16px;border-radius:999px;font-size:.8rem;font-weight:700;letter-spacing:1px;margin-bottom:18px}
+  .hero h1{font-size:2.5rem;line-height:1.2;margin-bottom:10px}
+  .hero .sub{font-style:italic;font-size:1.15rem;color:#fecaca;max-width:720px;margin:0 auto 26px}
+  .hero-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-block;padding:12px 24px;border-radius:12px;font-weight:700;transition:.2s;border:none;cursor:pointer;font-size:.95rem}
+  .btn:hover{text-decoration:none;transform:translateY(-2px)}
+  .btn-primary{background:var(--accent);color:#1e293b}
+  .btn-ghost{border:2px solid rgba(255,255,255,.6);color:#fff}
+  .btn-ghost:hover{background:rgba(255,255,255,.12)}
+  main{padding:50px 0}
+  section.block{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:34px;margin-bottom:30px;box-shadow:0 4px 16px rgba(0,0,0,.04)}
+  h2.sec-title{color:var(--primary-dark);font-size:1.5rem;margin-bottom:14px;padding-bottom:10px;border-bottom:3px solid var(--accent);display:inline-block}
+  h3{color:var(--primary-dark);margin:22px 0 10px;font-size:1.12rem}
+  p{margin-bottom:12px}
+  ul,ol{margin:0 0 14px 24px}
+  li{margin-bottom:6px}
+  .lead{font-size:1.02rem;color:#334155}
+  .box{border-radius:12px;padding:20px 22px;margin:18px 0;border-left:6px solid var(--primary)}
+  .box h4{margin-bottom:8px;font-size:1rem}
+  .box-konsep{background:#f0fdfa;border-color:var(--primary)}
+  .box-waspada{background:#fef2f2;border-color:#dc2626}
+  .box-tips{background:#f0fdf4;border-color:#16a34a}
+  .tbl-wrap{overflow-x:auto;margin:16px 0}
+  table{width:100%;border-collapse:collapse;background:#fff;font-size:.9rem}
+  th,td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+  th{background:var(--primary);color:#fff;font-weight:700}
+  tbody tr:nth-child(even){background:#f1f5f9}
+  td.center,th.center{text-align:center}
+  .foot-nav{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:34px 0}
+  .foot-nav a{background:var(--card);border:1px solid var(--line);padding:12px 18px;border-radius:12px;font-weight:700}
+  .foot-nav a:hover{border-color:var(--primary);text-decoration:none}
+  footer.site{background:#0f172a;color:#94a3b8;padding:34px 0;text-align:center;font-size:.88rem;margin-top:50px}
+  footer.site a{color:#5eead4}
+  footer.site .quote{font-style:italic;color:#e2e8f0;margin-top:12px}
+  .quiz{background:var(--card);border:2px solid #b91c1c;border-radius:var(--radius);padding:30px;margin-top:40px}
+  .quiz-head{text-align:center;margin-bottom:6px}
+  .quiz-head h2{color:#b91c1c;font-size:1.4rem}
+  .quiz-meta{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:14px 0 20px}
+  .quiz-meta span{background:#fef2f2;border:1px solid #fecaca;border-radius:999px;padding:6px 14px;font-size:.82rem;font-weight:600;color:#991b1b}
+  .warn{background:#fef2f2;border:1px solid #fecaca;color:#991b1b;border-radius:10px;padding:12px 16px;font-size:.88rem;margin-bottom:18px;text-align:center}
+  fieldset{border:1px solid var(--line);border-radius:12px;padding:20px;margin-bottom:22px}
+  legend{font-weight:800;color:var(--primary-dark);padding:0 10px;font-size:1rem}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .field label{display:block;font-weight:600;font-size:.86rem;margin-bottom:5px;color:#334155}
+  .field input,.field select,.field textarea{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:8px;font:inherit;background:#fff}
+  .field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--primary);border-color:transparent}
+  .field .req{color:var(--bad)}
+  .q{margin-bottom:16px;padding:14px;border:1px solid var(--line);border-radius:10px;background:#fafafa}
+  .q .qtext{font-weight:600;margin-bottom:10px}
+  .q .opt{display:flex;align-items:flex-start;gap:8px;padding:7px 10px;border-radius:8px;cursor:pointer;transition:.15s}
+  .q .opt:hover{background:#f0fdfa}
+  .q .opt input{margin-top:4px;accent-color:var(--primary)}
+  .q.correct{border-color:var(--ok);background:#f0fdf4}
+  .q.wrong{border-color:var(--bad);background:#fef2f2}
+  .q .answer-note{display:none;font-size:.85rem;margin-top:8px;font-weight:600}
+  .q.correct .answer-note,.q.wrong .answer-note{display:block}
+  textarea{min-height:90px;resize:vertical}
+  .section-label{background:var(--primary);color:#fff;padding:10px 16px;border-radius:10px;font-weight:700;margin:20px 0 12px}
+  .section-label.pgk{background:#7c2d12}
+  .section-label.bs{background:#1e3a8a}
+  .section-label.match{background:#581c87}
+  .match-row{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:center;padding:8px 0;border-bottom:1px dashed var(--line)}
+  .match-row:last-child{border-bottom:none}
+  .match-item{font-weight:600}
+  .match-select{padding:8px;border:1px solid var(--line);border-radius:8px;font:inherit;background:#fff}
+  .result-box{display:none;background:#0f172a;color:#fff;border-radius:12px;padding:24px;margin:20px 0;text-align:center}
+  .result-box.show{display:block}
+  .result-box .big{font-size:2.6rem;font-weight:800;color:var(--accent)}
+  .result-box .pred{font-size:1.1rem;margin:6px 0 14px}
+  .result-list{text-align:left;max-width:520px;margin:0 auto;font-size:.88rem}
+  .result-list li{margin-bottom:4px}
+  .banner{display:none;border-radius:10px;padding:14px 18px;margin:14px 0;font-weight:600;text-align:center}
+  .banner.ok{display:block;background:#f0fdf4;border:1px solid #bbf7d0;color:#166534}
+  .banner.err{display:block;background:#fef2f2;border:1px solid #fecaca;color:#991b1b}
+  .quiz-actions{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:18px}
+  .btn-send{background:#b91c1c;color:#fff}
+  .btn-send:hover{background:#991b1b}
+  .btn-dl{background:#1e293b;color:#fff}
+  .btn-mail{background:var(--accent);color:#1e293b}
+  .btn-reset{background:#e2e8f0;color:#1e293b}
+  @media(max-width:700px){
+    .grid2,.match-row{grid-template-columns:1fr}
+    .nav-links{display:none}
+    .hero h1{font-size:1.8rem}
+    section.block{padding:22px}
+  }
+</style>
+</head>
+<body>
+<header><div class="container"><nav>
+  <div class="logo">Basic<span>English</span> 📘</div>
+  <div class="nav-links">
+    <a href="index.html">Beranda</a><a href="index.html#about">Tentang</a><a href="index.html#toc">Daftar Isi</a><a href="index.html#author">Penulis</a><a href="index.html#cta" class="btn-beranda">Pesan Buku</a>
+  </div>
+</nav></div></header>
+<section class="hero"><div class="container">
+  <span class="badge">📌 PERTEMUAN 8 DARI 16 • UJIAN TENGAH SEMESTER</span>
+  <h1>UTS (Mid-Term Examination)</h1>
+  <p class="sub">Evaluasi Komprehensif Bab 1 (Descriptive Text) &amp; Bab 2 (Narrative Text)<br><em>Basic English: Descriptive, Narrative, and Procedure Text</em></p>
+  <div class="hero-actions"><a href="index.html" class="btn btn-ghost">← Kembali ke Daftar Isi</a><a href="#quiz" class="btn btn-primary">Mulai Ujian</a><a href="9.html" class="btn btn-ghost">Setelah UTS →</a></div>
+</div></section>
+<main><div class="container">
+<section class="block" id="pendahuluan">
+  <h2 class="sec-title">Pengantar Ujian Tengah Semester</h2>
+  <p class="lead">Selamat! Anda telah menyelesaikan <b>7 pertemuan</b> yang mencakup dua bab utama: <b>Bab 1 – Descriptive Text</b> (Pertemuan 2–4) dan <b>Bab 2 – Narrative Text</b> (Pertemuan 5–7). Ujian Tengah Semester ini dirancang untuk mengukur pemahaman komprehensif Anda terhadap kedua bab tersebut.</p>
+  <div class="box box-konsep"><h4>📋 Cakupan Materi UTS</h4><ul>
+    <li><b>Pertemuan 2:</b> Descriptive Text – Definition and Purpose</li><li><b>Pertemuan 3:</b> Descriptive Text – Generic Structure and Kinds</li><li><b>Pertemuan 4:</b> Descriptive Text – Identifying Information and Creating</li><li><b>Pertemuan 5:</b> Narrative Text – Definition and Purpose</li><li><b>Pertemuan 6:</b> Narrative Text – Generic Structure and Kinds</li><li><b>Pertemuan 7:</b> Narrative Text – Identifying Information and Creating</li>
+  </ul></div>
+  <div class="box box-waspada"><h4>⚠️ Petunjuk Pengerjaan</h4><ul>
+    <li>UTS terdiri dari <b>4 bagian</b>: Pilihan Ganda (20 soal), Pilihan Ganda Kompleks (5 soal), Benar/Salah (5 soal), dan Menjodohkan (5 soal).</li>
+    <li>Total bobot: <b>100 poin</b> (PG 50 poin, PGK 20 poin, B/S 10 poin, Matching 20 poin).</li><li>Waktu pengerjaan disarankan: <b>90 menit</b>.</li><li>Isi data peserta dengan lengkap sebelum mengirim jawaban.</li><li>Jawaban akan dikirim ke email pengajar (<i>poppyfauziah2906@gmail.com</i>) sebagai pesan baru yang terformat rapi.</li>
+  </ul></div>
+  <div class="box box-tips"><h4>💡 Tips Mengerjakan UTS</h4><ol>
+    <li>Kerjakan bagian yang paling Anda kuasai terlebih dahulu.</li><li>Untuk PGK, pilih <b>semua</b> jawaban yang benar — tidak boleh kurang, tidak boleh lebih.</li><li>Untuk B/S, baca pernyataan dengan teliti — perhatikan kata kunci seperti "selalu", "hanya", "wajib".</li><li>Untuk Menjodohkan, cocokkan istilah dengan definisi/ciri yang paling tepat.</li><li>Periksa kembali jawaban sebelum menekan tombol "Kirim".</li>
+  </ol></div>
+  <div class="tbl-wrap"><table><thead><tr><th>Bagian</th><th>Jenis Soal</th><th>Jumlah</th><th>Bobot/Soal</th><th>Total</th></tr></thead><tbody>
+    <tr><td>A</td><td>Pilihan Ganda (PG)</td><td class="center">20</td><td class="center">2,5</td><td class="center">50</td></tr><tr><td>B</td><td>Pilihan Ganda Kompleks (PGK)</td><td class="center">5</td><td class="center">4</td><td class="center">20</td></tr><tr><td>C</td><td>Benar / Salah (B/S)</td><td class="center">5</td><td class="center">2</td><td class="center">10</td></tr><tr><td>D</td><td>Menjodohkan (Matching)</td><td class="center">5</td><td class="center">4</td><td class="center">20</td></tr><tr><td colspan="4" style="text-align:right;font-weight:700">TOTAL</td><td class="center" style="font-weight:700">100</td></tr>
+  </tbody></table></div>
+</section>
+
+<section class="quiz" id="quiz">
+<div class="quiz-head"><h2>📝 UJIAN TENGAH SEMESTER</h2><div class="quiz-meta"><span>📚 Materi: Pertemuan 2–7</span><span>⏱️ Durasi: 90 menit</span><span>🎯 Total: 100 poin</span></div><div class="warn">⚠️ Mohon lengkapi semua data dan jawaban terlebih dahulu! Jawaban terkirim ke email pengajar sebagai pesan baru yang terformat rapi.</div></div>
+<form id="examForm" action="https://formsubmit.co/poppyfauziah2906@gmail.com" method="POST">
+<input type="hidden" name="_subject" value="📋 Hasil UTS – Basic English (Poppy Fauziah Syafitri)"><input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false"><input type="hidden" name="_honey" style="display:none"><input type="hidden" name="Total_Skor" id="totalSkor" value=""><input type="hidden" name="Predikat_UTS" id="predikat" value="">
+<fieldset><legend>📋 Data Peserta</legend><div class="grid2">
+<div class="field"><label>Nama Lengkap <span class="req">*</span></label><input type="text" name="Nama" id="fNama" placeholder="Nama lengkap Anda" required></div>
+<div class="field"><label>NIS / ID Santri <span class="req">*</span></label><input type="text" name="NIS_ID" id="fNIS" placeholder="Misal: 2026-ABI-017" required></div>
+<div class="field"><label>Institusi / Asrama <span class="req">*</span></label><select name="Institusi" id="fInstitusi" required><option value="">— Pilih —</option><option>ABI Center Islamic Boarding School</option><option>Sekolah Umum (SMP/SMA/SMK)</option><option>Madrasah (MTs/MA)</option><option>Pesantren Lain</option><option>Umum / Belajar Mandiri</option></select></div>
+<div class="field"><label>Program / Kelas <span class="req">*</span></label><select name="Program" id="fProgram" required><option value="">— Pilih —</option><option>Program Tahap Dasar (Beginner)</option><option>Program Tahap Menengah (Intermediate)</option><option>Kelas X</option><option>Kelas XI</option><option>Kelas XII</option><option>Umum / Mandiri</option></select></div>
+<div class="field"><label>Email (untuk balasan) <span class="req">*</span></label><input type="email" name="email" id="fEmail" placeholder="email@anda.com" required></div>
+<div class="field"><label>Tanggal Ujian <span class="req">*</span></label><input type="date" name="Tanggal" id="fTanggal" required></div>
+</div></fieldset>
+
+<div class="section-label">📋 BAGIAN A – Pilihan Ganda (20 soal × 2,5 poin = 50 poin)</div>
+<fieldset><legend>Pilih satu jawaban yang paling tepat</legend>
+<div id="pgQuestions"></div>
+</fieldset>
+<div class="section-label pgk">📋 BAGIAN B – Pilihan Ganda Kompleks (5 soal × 4 poin = 20 poin)</div>
+<fieldset><legend>Pilih <b>SEMUA</b> jawaban yang benar (bisa lebih dari satu)</legend><div id="pgkQuestions"></div></fieldset>
+<div class="section-label bs">📋 BAGIAN C – Benar / Salah (5 soal × 2 poin = 10 poin)</div>
+<fieldset><legend>Tentukan apakah pernyataan berikut Benar atau Salah</legend><div id="bsQuestions"></div></fieldset>
+<div class="section-label match">📋 BAGIAN D – Menjodohkan (5 soal × 4 poin = 20 poin)</div>
+<fieldset><legend>Cocokkan istilah di kiri dengan definisi/ciri di kanan</legend><p style="font-size:.88rem;color:var(--muted);margin-bottom:14px">Pilih huruf (A–E) yang paling tepat untuk setiap nomor.</p><div id="matchQuestions"></div></fieldset>
+
+<div class="result-box" id="resultBox"><div style="font-size:.9rem;color:#94a3b8">HASIL UJIAN TENGAH SEMESTER</div><div class="big" id="scoreNum">0</div><div class="pred" id="predText">Predikat: -</div><div class="result-list" id="detailResult" style="margin-top:14px"></div><p style="font-size:.8rem;color:#94a3b8;margin-top:12px">* Hasil dikirim ke email pengajar untuk diverifikasi.</p></div>
+<div class="banner" id="banner"></div>
+<div class="quiz-actions"><button type="submit" class="btn btn-send" id="btnSend">✉️ KIRIM JAWABAN &amp; LIHAT HASIL</button><button type="button" class="btn btn-dl" id="btnPdf">📥 UNDUH PDF LENGKAP</button><button type="button" class="btn btn-dl" id="btnScore">📊 UNDUH SKOR SAJA</button><button type="button" class="btn btn-mail" id="btnMail">✉️ KIRIM EMAIL PENGAJAR</button><button type="button" class="btn btn-reset" id="btnReset">🔄 MULAI ULANG</button></div>
+</form>
+</section>
+<div class="foot-nav"><a href="7.html">← Pertemuan 7: Narrative Text – Identifying &amp; Creating</a><a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">↑ Ke Atas</a><a href="9.html">Pertemuan 9: Procedure Text – Definition and Purpose →</a></div>
+</div></main>
+<footer class="site"><div class="container"><p>© 2026 Poppy Fauziah Syafitri, M.Pd — ABI Center Islamic Boarding School</p><p>📧 <a href="mailto:poppyfauziah2906@gmail.com">poppyfauziah2906@gmail.com</a></p><p class="quote">"Learning a language is opening a window to the world — one lesson at a time."</p></div></footer>
+
+<script>
+(function(){
+"use strict";
+const EMAIL="poppyfauziah2906@gmail.com";
+const pg=[
+["Descriptive Text paling tepat didefinisikan sebagai teks yang...",["Menceritakan kisah dengan konflik dan resolusi","Menggambarkan orang, tempat, benda, atau hewan tertentu secara spesifik","Memberi instruksi langkah demi langkah","Meyakinkan pembaca tentang suatu pendapat"],"b"],
+["Tense yang dominan digunakan dalam Descriptive Text adalah...",["Simple Past Tense","Simple Present Tense","Present Continuous Tense","Future Tense"],"b"],
+["Struktur generik Descriptive Text terdiri dari...",["Orientation → Complication → Resolution","Goal → Materials → Steps","Identification → Description","Thesis → Arguments → Reiteration"],"c"],
+["Perbedaan utama Descriptive Text dengan Report Text adalah...",["Descriptive menggunakan Past Tense, Report menggunakan Present Tense","Descriptive menggambarkan objek spesifik, Report menggambarkan kelas objek secara umum","Descriptive lebih panjang dari Report","Tidak ada perbedaan, keduanya sama"],"b"],
+["Teknik membaca cepat untuk menemukan informasi spesifik (nama, tempat, angka) disebut...",["Skimming","Scanning","Extensive reading","Intensive reading"],"b"],
+["Tahap pertama dalam process writing yang melibatkan brainstorming dan pembuatan outline adalah...",["Drafting","Editing","Pre-writing","Publishing"],"c"],
+["Narrative Text paling tepat didefinisikan sebagai teks yang...",["Menggambarkan objek tertentu secara detail","Menceritakan kisah imajinatif atau nyata dengan konflik untuk menghibur","Memberi instruksi langkah demi langkah","Meyakinkan pembaca tentang suatu pendapat"],"b"],
+["Tense yang dominan digunakan dalam Narrative Text adalah...",["Simple Past Tense","Simple Present Tense","Present Continuous Tense","Future Tense"],"a"],
+["Struktur generik Narrative Text yang benar adalah...",["Identification → Description","Orientation → Complication → Resolution","Goal → Materials → Steps","Thesis → Arguments → Reiteration"],"b"],
+["Jenis Narrative Text yang tokohnya adalah hewan yang berperilaku seperti manusia disebut...",["Legend","Folktale","Fable","Myth"],"c"],
+["'Legend' biasanya menceritakan tentang...",["Asal-usul suatu tempat atau fenomena alam","Hewan yang bisa berbicara","Kisah cinta modern","Petualangan luar angkasa"],"a"],
+["Fungsi utama bagian Orientation dalam Narrative Text adalah...",["Menyelesaikan konflik cerita","Memperkenalkan tokoh, latar tempat, dan latar waktu","Menyampaikan pesan moral","Memunculkan masalah utama"],"b"],
+["Bagian di mana masalah atau konflik utama cerita muncul disebut...",["Orientation","Resolution","Complication","Reorientation"],"c"],
+["Bagian opsional yang biasanya berisi pesan moral (moral value) disebut...",["Reorientation / Coda","Complication","Resolution","Orientation"],"a"],
+["Dalam kalimat 'The library has tall shelves. They are filled with books.' Kata 'They' merujuk pada...",["The library","Books","Tall shelves","Students"],"c"],
+["Perbedaan utama antara revising dan editing adalah...",["Revising memperbaiki isi & struktur; editing memperbaiki grammar & ejaan","Revising dilakukan setelah publishing; editing dilakukan sebelum drafting","Revising hanya untuk grammar; editing hanya untuk ide","Tidak ada perbedaan, keduanya sama"],"a"],
+["Cerita yang tokohnya adalah dewa, dewi, atau makhluk supernatural disebut...",["Fable","Legend","Folktale","Myth"],"d"],
+["Dalam Narrative Text, Resolution selalu datang setelah...",["Orientation","Complication","Reorientation","Coda"],"b"],
+["'Setting' dalam Narrative Text merujuk pada...",["Sifat dan watak tokoh","Waktu dan tempat kejadian cerita","Konflik utama cerita","Pesan moral di akhir cerita"],"b"],
+["Jika sebuah cerita berakhir dengan kalimat 'And they lived happily ever after,' bagian ini termasuk...",["Orientation","Complication","Climax","Resolution"],"d"]
+];
+const pgk=[
+["Manakah yang merupakan ciri kebahasaan Descriptive Text?",["Simple Present Tense","Specific participant (objek partikular)","Simple Past Tense","Banyak adjective dan noun phrase","Temporal conjunctions (then, after that)"],["a","b","d"]],
+["Manakah yang termasuk struktur WAJIB dalam Narrative Text?",["Orientation","Complication","Resolution","Reorientation / Coda","Identification"],["a","b","c"]],
+["Manakah yang termasuk kinds (jenis) Narrative Text?",["Fable","Legend","Report","Folktale","Myth"],["a","b","d","e"]],
+["Manakah yang merupakan tahap dalam process writing?",["Pre-writing","Drafting","Revising","Editing","Publishing"],["a","b","c","d","e"]],
+["Manakah yang merupakan fungsi sosial Narrative Text?",["To amuse or entertain the reader","To teach moral lessons","To describe a particular object","To preserve culture and folklore","To give step-by-step instructions"],["a","b","d"]]
+];
+const bs=[
+["Descriptive Text menggunakan Simple Past Tense sebagai tense dominannya.","salah"],
+["Narrative Text wajib memiliki Complication (konflik/masalah).","benar"],
+["Fable adalah jenis Narrative Text yang tokohnya manusia biasa.","salah"],
+["Identification adalah bagian pertama dari struktur generik Descriptive Text.","benar"],
+["Reorientation / Coda adalah bagian WAJIB yang harus ada di setiap Narrative Text.","salah"]
+];
+const match=[
+["Descriptive Text", "B"],["Narrative Text","A"],["Fable","C"],["Legend","D"],["Report Text","E"]
+];
+const choices=["A. Orientation → Complication → Resolution","B. Identification → Description","C. Tokoh hewan berperilaku seperti manusia","D. Menjelaskan asal-usul suatu tempat","E. Membahas objek secara umum/ilmiah"];
+const $=id=>document.getElementById(id);
+function render(){
+$("pgQuestions").innerHTML=pg.map((q,i)=>`<div class="q" data-q="pg${i+1}"><div class="qtext">${i+1}. ${q[0]}</div>${q[1].map((o,j)=>`<label class="opt"><input type="radio" name="pg${i+1}" value="${"abcd"[j]}"><span>${"abcd"[j]}. ${o}</span></label>`).join("")}<div class="answer-note"></div></div>`).join("");
+$("pgkQuestions").innerHTML=pgk.map((q,i)=>`<div class="q" data-q="pgk${i+1}"><div class="qtext">${i+1}. ${q[0]} (Pilih semua yang benar)</div>${q[1].map((o,j)=>`<label class="opt"><input type="checkbox" name="pgk${i+1}" value="${"abcde"[j]}"><span>${"abcde"[j]}. ${o}</span></label>`).join("")}<div class="answer-note"></div></div>`).join("");
+$("bsQuestions").innerHTML=bs.map((q,i)=>`<div class="q" data-q="bs${i+1}"><div class="qtext">${i+1}. ${q[0]}</div><label class="opt"><input type="radio" name="bs${i+1}" value="benar"><span>Benar</span></label><label class="opt"><input type="radio" name="bs${i+1}" value="salah"><span>Salah</span></label><div class="answer-note"></div></div>`).join("");
+$("matchQuestions").innerHTML=match.map((q,i)=>`<div class="q" data-q="m${i+1}"><div class="qtext">${i+1}. ${q[0]}</div><select class="match-select" name="m${i+1}" id="m${i+1}"><option value="">— Pilih —</option>${choices.map((c,j)=>`<option value="${"ABCDE"[j]}">${c}</option>`).join("")}</select><div class="answer-note"></div></div>`).join("");
+}
+render();
+const KEY_PG=Object.fromEntries(pg.map((q,i)=>["pg"+(i+1),q[2]]));
+const KEY_PGK=Object.fromEntries(pgk.map((q,i)=>["pgk"+(i+1),q[2]]));
+const KEY_BS=Object.fromEntries(bs.map((q,i)=>["bs"+(i+1),q[1]]));
+const KEY_MATCH=Object.fromEntries(match.map((q,i)=>["m"+(i+1),q[1]]));
+const form=$("examForm"),banner=$("banner");
+function predikat(s){if(s>=85)return "A (Sangat Memuaskan)";if(s>=75)return "B (Memuaskan)";if(s>=60)return "C (Cukup)";if(s>=40)return "D (Kurang)";return "E (Sangat Kurang)";}
+function validate(){
+const fields=[["fNama","Nama Lengkap"],["fNIS","NIS / ID Santri"],["fInstitusi","Institusi / Asrama"],["fProgram","Program / Kelas"],["fEmail","Email"],["fTanggal","Tanggal Ujian"]];
+for(const [id,label] of fields){const el=$(id);if(!el.value.trim()){alert("⚠️ Mohon lengkapi data peserta: "+label);el.focus();el.scrollIntoView({behavior:"smooth",block:"center"});return false;}}
+for(const q of Object.keys(KEY_PG)){if(!form.querySelector('input[name="'+q+'"]:checked')){alert("⚠️ Mohon jawab seluruh 20 soal Pilihan Ganda!");document.querySelector('[data-q="'+q+'"]').scrollIntoView({behavior:"smooth",block:"center"});return false;}}
+for(const q of Object.keys(KEY_PGK)){if(!form.querySelectorAll('input[name="'+q+'"]:checked').length){alert("⚠️ Mohon jawab seluruh 5 soal Pilihan Ganda Kompleks!");document.querySelector('[data-q="'+q+'"]').scrollIntoView({behavior:"smooth",block:"center"});return false;}}
+for(const q of Object.keys(KEY_BS)){if(!form.querySelector('input[name="'+q+'"]:checked')){alert("⚠️ Mohon jawab seluruh 5 soal Benar/Salah!");document.querySelector('[data-q="'+q+'"]').scrollIntoView({behavior:"smooth",block:"center"});return false;}}
+for(const q of Object.keys(KEY_MATCH)){if(!$(q).value){alert("⚠️ Mohon jawab seluruh 5 soal Menjodohkan!");$(q).scrollIntoView({behavior:"smooth",block:"center"});return false;}}
+return true;
+}
+function grade(){
+let skorPG=0,skorPGK=0,skorBS=0,skorMatch=0;
+Object.keys(KEY_PG).forEach(q=>{const sel=form.querySelector('input[name="'+q+'"]:checked'),box=document.querySelector('[data-q="'+q+'"]'),ok=sel&&sel.value===KEY_PG[q];box.classList.toggle("correct",!!ok);box.classList.toggle("wrong",!ok);box.querySelector(".answer-note").textContent=ok?"✅ Benar (+2,5)":"❌ Salah — kunci: "+KEY_PG[q].toUpperCase();if(ok)skorPG+=2.5;});
+Object.keys(KEY_PGK).forEach(q=>{const checked=Array.from(form.querySelectorAll('input[name="'+q+'"]:checked')).map(e=>e.value).sort(),correct=KEY_PGK[q].slice().sort(),ok=JSON.stringify(checked)===JSON.stringify(correct),box=document.querySelector('[data-q="'+q+'"]');box.classList.toggle("correct",ok);box.classList.toggle("wrong",!ok);box.querySelector(".answer-note").textContent=ok?"✅ Benar semua (+4)":"❌ Kurang tepat — kunci: "+correct.join(", ").toUpperCase();if(ok)skorPGK+=4;});
+Object.keys(KEY_BS).forEach(q=>{const sel=form.querySelector('input[name="'+q+'"]:checked'),box=document.querySelector('[data-q="'+q+'"]'),ok=sel&&sel.value===KEY_BS[q];box.classList.toggle("correct",!!ok);box.classList.toggle("wrong",!ok);box.querySelector(".answer-note").textContent=ok?"✅ Benar (+2)":"❌ Salah — kunci: "+KEY_BS[q].toUpperCase();if(ok)skorBS+=2;});
+Object.keys(KEY_MATCH).forEach(q=>{const ok=$(q).value===KEY_MATCH[q],box=document.querySelector('[data-q="'+q+'"]');box.classList.toggle("correct",ok);box.classList.toggle("wrong",!ok);box.querySelector(".answer-note").textContent=ok?"✅ Benar (+4)":"❌ Salah — kunci: "+KEY_MATCH[q];if(ok)skorMatch+=4;});
+const total=skorPG+skorPGK+skorBS+skorMatch;
+$("scoreNum").textContent=total.toFixed(0);$("predText").textContent="Predikat: "+predikat(total);
+$("detailResult").innerHTML=`<ul><li><b>Bagian A (PG):</b> ${skorPG}/50</li><li><b>Bagian B (PGK):</b> ${skorPGK}/20</li><li><b>Bagian C (B/S):</b> ${skorBS}/10</li><li><b>Bagian D (Matching):</b> ${skorMatch}/20</li></ul>`;
+$("resultBox").classList.add("show");$("totalSkor").value=total.toFixed(0)+"/100";$("predikat").value=predikat(total);
+return {total,skorPG,skorPGK,skorBS,skorMatch};
+}
+form.addEventListener("submit",async ev=>{ev.preventDefault();banner.className="banner";banner.textContent="";if(!validate())return;const res=grade();$("resultBox").scrollIntoView({behavior:"smooth",block:"center"});const btn=$("btnSend");btn.disabled=true;btn.textContent="⏳ MENGIRIM...";try{const r=await fetch("https://formsubmit.co/ajax/"+EMAIL,{method:"POST",body:new FormData(form)});if(!r.ok)throw new Error("HTTP "+r.status);banner.className="banner ok";banner.textContent="✅ Jawaban UTS terkirim ke email pengajar ("+EMAIL+"). Total Skor: "+res.total+"/100 ("+predikat(res.total)+").";}catch(err){banner.className="banner err";banner.textContent='⚠️ Pengiriman otomatis gagal ('+err.message+'). Hasil tetap tersimpan di layar. Silakan gunakan tombol "Kirim Email Pengajar" sebagai alternatif.';}finally{btn.disabled=false;btn.textContent="✉️ KIRIM JAWABAN & LIHAT HASIL";}});
+function printDoc(title,body){const w=window.open("","_blank");if(!w){alert("Izinkan pop-up untuk mengunduh/ mencetak PDF.");return;}w.document.write('<!doctype html><html><head><meta charset="utf-8"><title>'+title+'</title><style>body{font-family:Arial;padding:30px;max-width:800px;margin:auto;color:#222}h1,h2{color:#b91c1c}table{border-collapse:collapse;width:100%}td,th{border:1px solid #ccc;padding:8px;font-size:14px}.card{border:3px solid #b91c1c;border-radius:16px;padding:35px;text-align:center}.big{font-size:3rem;font-weight:800;color:#f59e0b}@media print{button{display:none}}</style></head><body>'+body+'<script>window.onload=function(){window.print()}<\/script></body></html>');w.document.close();}
+$("btnPdf").addEventListener("click",()=>{if(!validate())return;const r=grade(),rows=[["Nama",$("fNama").value],["NIS/ID",$("fNIS").value],["Institusi",$("fInstitusi").value],["Program",$("fProgram").value],["Tanggal",$("fTanggal").value],["Total Skor",r.total+"/100"],["Predikat",predikat(r.total)],["PG",r.skorPG+"/50"],["PGK",r.skorPGK+"/20"],["B/S",r.skorBS+"/10"],["Matching",r.skorMatch+"/20"]];printDoc("UTS - "+$("fNama").value,'<h1>📋 UJIAN TENGAH SEMESTER – Basic English</h1><h3>Descriptive &amp; Narrative Text</h3><table>'+rows.map(x=>"<tr><th>"+x[0]+"</th><td>"+x[1]+"</td></tr>").join("")+'</table><hr><p>Dokumen dihasilkan otomatis dari e-book Basic English — Poppy Fauziah Syafitri, M.Pd | ABI Center Islamic Boarding School</p>');});
+$("btnScore").addEventListener("click",()=>{if(!validate())return;const r=grade(),nama=$("fNama").value;printDoc("Skor UTS - "+nama,'<div class="card"><h1>SKOR UTS</h1><p><b>'+nama+'</b></p><p>Basic English – Descriptive &amp; Narrative Text</p><div class="big">'+r.total+'</div><p>/100</p><p><b>Predikat: '+predikat(r.total)+'</b></p><p>PG: '+r.skorPG+'/50 | PGK: '+r.skorPGK+'/20 | B/S: '+r.skorBS+'/10 | Matching: '+r.skorMatch+'/20</p><p>Poppy Fauziah Syafitri, M.Pd — ABI Center Islamic Boarding School</p></div>');});
+$("btnMail").addEventListener("click",()=>{if(!validate())return;const r=grade(),nama=$("fNama").value,body='HASIL UTS – BASIC ENGLISH\n\nNama: '+nama+'\nNIS/ID: '+$("fNIS").value+'\nInstitusi: '+$("fInstitusi").value+'\nProgram: '+$("fProgram").value+'\nTanggal: '+$("fTanggal").value+'\n\nTotal Skor: '+r.total+'/100\nPredikat: '+predikat(r.total)+'\n\nRincian:\n- PG: '+r.skorPG+'/50\n- PGK: '+r.skorPGK+'/20\n- B/S: '+r.skorBS+'/10\n- Matching: '+r.skorMatch+'/20';window.location.href='mailto:'+EMAIL+'?subject='+encodeURIComponent('Hasil UTS – '+nama)+'&body='+encodeURIComponent(body);});
+$("btnReset").addEventListener("click",()=>{if(!confirm("Mulai ulang ujian? Semua jawaban akan dihapus."))return;form.reset();document.querySelectorAll(".q").forEach(b=>{b.classList.remove("correct","wrong");b.querySelector(".answer-note").textContent="";});$("resultBox").classList.remove("show");banner.className="banner";banner.textContent="";$("totalSkor").value="";$("predikat").value="";window.scrollTo({top:$("quiz").offsetTop-80,behavior:"smooth"});});
+})();
+</script>
+</body>
+</html>

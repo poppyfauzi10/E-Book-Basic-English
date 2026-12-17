@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Basic English – Poppy Fauziah Syafitri, M.Pd | Descriptive, Narrative, and Procedure Text</title>
+<meta name="description" content="Buku Basic English: Descriptive, Narrative, and Procedure Text oleh Poppy Fauziah Syafitri, M.Pd – 3 Bab, 16 Pertemuan, ABI Center Islamic Boarding School.">
+<style>
+  :root{
+    --primary:#0f766e; --primary-dark:#115e59; --accent:#f59e0b;
+    --bg:#f8fafc; --card:#ffffff; --text:#1e293b; --muted:#64748b;
+    --line:#e2e8f0; --radius:16px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Segoe UI',system-ui,-apple-system,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
+  a{color:var(--primary);text-decoration:none}
+  .container{max-width:1080px;margin:0 auto;padding:0 20px}
+  section{padding:70px 0}
+  .section-tag{display:inline-block;background:#ccfbf1;color:var(--primary-dark);font-size:.8rem;font-weight:700;letter-spacing:1px;text-transform:uppercase;padding:6px 14px;border-radius:999px;margin-bottom:14px}
+  h2.section-title{font-size:2rem;margin-bottom:12px;color:var(--primary-dark)}
+  .lead{color:var(--muted);max-width:760px;margin-bottom:30px}
+  header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .logo{font-weight:800;color:var(--primary-dark);font-size:1.05rem}
+  .logo span{color:var(--accent)}
+  .nav-links{display:flex;gap:22px;font-size:.92rem;font-weight:600}
+  .nav-links a:hover{color:var(--primary)}
+  .nav-cta{background:var(--primary);color:#fff!important;padding:9px 18px;border-radius:999px}
+  .nav-cta:hover{background:var(--primary-dark)}
+  .hero{background:linear-gradient(135deg,#134e4a 0%,var(--primary) 55%,#059669 100%);color:#fff;padding:80px 0 90px}
+  .hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:50px;align-items:center}
+  .badge{display:inline-block;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.3);padding:6px 14px;border-radius:999px;font-size:.8rem;font-weight:600;margin-bottom:18px}
+  .hero h1{font-size:3rem;line-height:1.15;margin-bottom:10px}
+  .hero .subtitle{font-style:italic;font-size:1.25rem;color:#a7f3d0;margin-bottom:18px}
+  .hero p{color:#e2e8f0;max-width:560px;margin-bottom:22px}
+  .hero .author-line{font-weight:700;margin-bottom:26px}
+  .btn{display:inline-block;padding:13px 26px;border-radius:12px;font-weight:700;transition:.2s}
+  .btn-primary{background:var(--accent);color:#1e293b}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(245,158,11,.4)}
+  .btn-outline{border:2px solid rgba(255,255,255,.6);color:#fff;margin-left:12px}
+  .btn-outline:hover{background:rgba(255,255,255,.12)}
+  .cover-wrap{display:flex;justify-content:center}
+  .cover-frame{background:#fff;padding:12px;border-radius:14px;box-shadow:0 25px 60px rgba(0,0,0,.35);transform:rotate(2deg)}
+  .cover-frame img{display:block;width:280px;height:auto;border-radius:8px;object-fit:cover}
+  .cover-caption{text-align:center;font-size:.78rem;color:var(--muted);margin-top:10px}
+  .features{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:34px}
+  .feature{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;transition:.2s}
+  .feature:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(15,118,110,.12)}
+  .feature .ico{font-size:1.8rem}
+  .feature h3{margin:10px 0 6px;font-size:1.02rem;color:var(--primary-dark)}
+  .feature p{font-size:.88rem;color:var(--muted)}
+  .book-table{width:100%;border-collapse:collapse;background:var(--card);border-radius:var(--radius);overflow:hidden;box-shadow:0 6px 20px rgba(0,0,0,.06)}
+  .book-table th,.book-table td{padding:13px 18px;border-bottom:1px solid var(--line);text-align:left;font-size:.93rem}
+  .book-table th{width:220px;background:#f1f5f9;color:var(--primary-dark);font-weight:700}
+  .author-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;align-items:center}
+  .author-photo{width:240px;height:240px;border-radius:50%;object-fit:cover;border:6px solid var(--primary);box-shadow:0 15px 35px rgba(15,118,110,.25);display:block;margin:0 auto}
+  .author-info h3{font-size:1.5rem;color:var(--primary-dark)}
+  .author-info .role{color:var(--accent);font-weight:700;margin-bottom:14px}
+  .author-info p{color:var(--muted);margin-bottom:12px}
+  .author-meta{font-size:.9rem;color:var(--primary-dark);font-weight:600}
+  .chapter{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--primary);border-radius:var(--radius);padding:24px 26px;margin-bottom:22px}
+  .chapter h3{color:var(--primary-dark);margin-bottom:4px;font-size:1.15rem}
+  .chapter .ch-sub{font-size:.85rem;color:var(--muted);margin-bottom:14px}
+  .meeting{display:flex;align-items:center;gap:14px;padding:11px 12px;border-radius:10px;transition:.15s}
+  .meeting:hover{background:#f0fdfa}
+  .meeting .num{flex:none;background:var(--primary);color:#fff;font-size:.75rem;font-weight:800;padding:5px 11px;border-radius:999px;white-space:nowrap}
+  .meeting.exam .num{background:var(--accent);color:#1e293b}
+  .meeting a{font-weight:600;color:var(--text)}
+  .meeting a:hover{color:var(--primary)}
+  .toc-note{font-size:.85rem;color:var(--muted);margin-bottom:24px}
+  .hl-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .hl{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px;text-align:center}
+  .hl .ico{font-size:2.2rem}
+  .hl h3{margin:12px 0 8px;color:var(--primary-dark);font-size:1.05rem}
+  .hl p{font-size:.88rem;color:var(--muted)}
+  .testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .testi{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px;position:relative}
+  .testi::before{content:"“";font-size:3.4rem;color:var(--accent);line-height:1;position:absolute;top:12px;right:20px;opacity:.5}
+  .testi p{font-size:.92rem;color:var(--muted);margin-bottom:16px}
+  .testi .who{font-weight:800;color:var(--primary-dark)}
+  .testi .who small{display:block;font-weight:500;color:var(--muted)}
+  .stars{color:var(--accent);margin-bottom:10px}
+  .cta{background:linear-gradient(135deg,var(--primary-dark),var(--primary));color:#fff;text-align:center;border-radius:24px;padding:60px 30px;margin:0 20px}
+  .cta h2{font-size:2rem;margin-bottom:12px}
+  .cta p{color:#d1fae5;max-width:640px;margin:0 auto 28px}
+  .cta .btn-resp{background:#fff;color:var(--primary-dark);margin-left:12px}
+  .cta .btn-resp:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.25)}
+  .cta small{display:block;margin-top:18px;color:#a7f3d0}
+  footer{background:#0f172a;color:#94a3b8;padding:40px 0;text-align:center;font-size:.9rem}
+  footer a{color:#5eead4}
+  footer .quote{font-style:italic;color:#e2e8f0;margin-top:14px}
+  @media(max-width:860px){
+    .hero-grid,.author-grid{grid-template-columns:1fr;text-align:center}
+    .features,.hl-grid,.testi-grid{grid-template-columns:1fr}
+    .nav-links{display:none}
+    .hero h1{font-size:2.2rem}
+    .btn-outline{margin-left:0;margin-top:10px}
+    .cta .btn-resp{margin-left:0;margin-top:12px}
+    .book-table th{width:38%}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="container"><nav>
+    <div class="logo">Basic<span>English</span> 📚</div>
+    <div class="nav-links">
+      <a href="#about">Tentang Buku</a><a href="#author">Penulis</a><a href="#toc">Daftar Isi</a><a href="#testi">Testimoni</a><a href="#respon">Respon Pembaca</a><a href="#cta" class="nav-cta">Pesan Sekarang</a>
+    </div>
+  </nav></div>
+</header>
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="badge">🕌 Buku Ajar Bahasa Inggris • 3 Bab • 16 Pertemuan</span>
+      <h1>Basic English</h1>
+      <div class="subtitle">Descriptive, Narrative, and Procedure Text</div>
+      <p>Dari Dasar Menuju Lancar — Panduan sistematis memahami, menganalisis, dan menulis tiga jenis teks utama dalam Bahasa Inggris, disusun dalam 16 pertemuan terstruktur untuk siswa, santri, dan guru.</p>
+      <div class="author-line">Oleh: Poppy Fauziah Syafitri, M.Pd</div>
+      <a href="#cta" class="btn btn-primary">📖 Pesan Buku Sekarang</a><a href="#toc" class="btn btn-outline">📑 Baca Daftar Isi</a>
+    </div>
+    <div><div class="cover-wrap"><div class="cover-frame"><img id="book-cover" src="cover-buku.png" alt="Cover Buku Basic English"></div></div>
+      <div class="cover-caption">Ganti cover cukup dengan menimpa file <b>cover-buku.png</b> di folder yang sama.</div>
+    </div>
+  </div>
+</section>
+<section id="about"><div class="container">
+  <span class="section-tag">Tentang Buku</span><h2 class="section-title">Mengapa Buku Ini Penting?</h2>
+  <p class="lead">Buku <i>Basic English</i> hadir sebagai jawaban atas kebutuhan bahan ajar Bahasa Inggris yang runtut dan mudah diikuti. Disusun berdasarkan pembagian materi pembelajaran 16 pertemuan, buku ini memandu pembaca menguasai tiga jenis teks — <b>Descriptive, Narrative,</b> dan <b>Procedure Text</b> — mulai dari definisi, tujuan, struktur generik, identifikasi informasi penting, hingga praktik menulis mandiri, lengkap dengan Ujian Tengah Semester (UTS) dan Ujian Akhir Semester (UAS).</p>
+  <p class="lead">Ditulis oleh <b>Poppy Fauziah Syafitri, M.Pd</b>, pengajar Bahasa Inggris di <b>ABI Center Islamic Boarding School</b>, buku ini memadukan pendekatan komunikatif dengan nilai-nilai karakter Islami, sehingga contoh, kosakata, dan latihan terasa relevan dengan keseharian peserta didik di lingkungan pesantren maupun sekolah umum.</p>
+  <div class="features">
+    <div class="feature"><div class="ico">📘</div><h3>3 Jenis Teks Inti</h3><p>Descriptive, Narrative, dan Procedure Text dibahas tuntas sesuai struktur kurikulum.</p></div>
+    <div class="feature"><div class="ico">🧭</div><h3>Roadmap 16 Pertemuan</h3><p>Alur belajar jelas dari kontrak pembelajaran hingga ujian akhir semester.</p></div>
+    <div class="feature"><div class="ico">🕌</div><h3>Konteks Boarding School</h3><p>Contoh dan kosakata dekat dengan kehidupan santri serta nilai karakter Islami.</p></div>
+    <div class="feature"><div class="ico">✍️</div><h3>Praktik Menulis Bertahap</h3><p>Dari mengidentifikasi informasi hingga menciptakan teks karya sendiri.</p></div>
+  </div>
+  <h2 class="section-title" style="margin-top:50px">Detail Buku</h2>
+  <table class="book-table">
+    <tr><th>Judul</th><td>Basic English: Descriptive, Narrative, and Procedure Text</td></tr><tr><th>Penulis</th><td>Poppy Fauziah Syafitri, M.Pd</td></tr><tr><th>Homebase</th><td>ABI Center Islamic Boarding School</td></tr><tr><th>Email</th><td><a href="mailto:poppyfauziah2906@gmail.com">poppyfauziah2906@gmail.com</a></td></tr><tr><th>Penerbit</th><td>ABI Center Press</td></tr><tr><th>Tahun Terbit</th><td>2026</td></tr><tr><th>Tebal</th><td>± 160 halaman</td></tr><tr><th>Format</th><td>Cetak &amp; Digital (E-Book)</td></tr><tr><th>Jumlah Bab</th><td>3 Bab</td></tr><tr><th>Jumlah Pertemuan</th><td>16 Pertemuan (termasuk UTS &amp; UAS)</td></tr>
+  </table>
+</div></section>
+<section id="author" style="background:#f1f5f9"><div class="container">
+  <span class="section-tag">Tentang Penulis</span><div class="author-grid">
+    <div><img id="author-photo" class="author-photo" src="photo-penulis.jpg" alt="Foto Poppy Fauziah Syafitri, M.Pd"><div class="cover-caption" style="margin-top:14px">Ganti foto cukup dengan menimpa file <b>photo-penulis.jpg</b>.</div></div>
+    <div class="author-info"><h3>Poppy Fauziah Syafitri, M.Pd</h3><div class="role">Pengajar Bahasa Inggris • ABI Center Islamic Boarding School</div>
+      <p>Berbasis di ABI Center Islamic Boarding School, Poppy Fauziah Syafitri, M.Pd mendedikasikan karier pendidikannya untuk membuat Bahasa Inggris mudah, menyenangkan, dan bermakna bagi peserta didik. Pengalaman mengajar yang panjang dirumuskan ke dalam buku ajar yang terstruktur, sistematis, dan aplikatif.</p>
+      <p>Buku <i>Basic English</i> ini merupakan kristalisasi materi pembelajaran 16 pertemuan yang telah dipraktikkannya di kelas — memadukan pendekatan komunikatif, latihan menulis bertahap, serta penanaman nilai karakter Islami dalam setiap aktivitas belajar.</p>
+      <div class="author-meta">📧 <a href="mailto:poppyfauziah2906@gmail.com">poppyfauziah2906@gmail.com</a> &nbsp;|&nbsp; 🏫 Institusi: ABI Center Islamic Boarding School</div>
+    </div>
+  </div>
+</div></section>
+<section id="toc"><div class="container">
+  <span class="section-tag">Daftar Isi</span><h2 class="section-title">3 Bab • 16 Pertemuan</h2>
+  <p class="toc-note">Klik untuk membaca tiap pertemuan (membuka di tab baru). Pertemuan 8 = UTS, Pertemuan 16 = UAS.</p>
+  <div class="chapter"><h3>Bab 1 — Fondasi &amp; Descriptive Text</h3><div class="ch-sub">Pertemuan 1–4</div>
+    <div class="meeting"><span class="num">Pertemuan 1</span><a href="1.html" target="_blank" rel="noopener">Kontrak Pembelajaran</a></div>
+    <div class="meeting"><span class="num">Pertemuan 2</span><a href="2.html" target="_blank" rel="noopener">Descriptive Text: Definition and Purpose</a></div>
+    <div class="meeting"><span class="num">Pertemuan 3</span><a href="3.html" target="_blank" rel="noopener">Descriptive Text: Generic Structure and Kinds</a></div>
+    <div class="meeting"><span class="num">Pertemuan 4</span><a href="4.html" target="_blank" rel="noopener">Descriptive Text: Identifying Important Information and Creating a Descriptive Text</a></div>
+  </div>
+  <div class="chapter"><h3>Bab 2 — Narrative Text</h3><div class="ch-sub">Pertemuan 5–8</div>
+    <div class="meeting"><span class="num">Pertemuan 5</span><a href="5.html" target="_blank" rel="noopener">Narrative Text: Definition and Purpose</a></div>
+    <div class="meeting"><span class="num">Pertemuan 6</span><a href="6.html" target="_blank" rel="noopener">Narrative Text: Generic Structure and Kinds</a></div>
+    <div class="meeting"><span class="num">Pertemuan 7</span><a href="7.html" target="_blank" rel="noopener">Narrative Text: Identifying Important Information and Creating a Narrative Text</a></div>
+    <div class="meeting exam"><span class="num">Pertemuan 8</span><a href="8.html" target="_blank" rel="noopener">UTS (Mid-Term Examination)</a></div>
+  </div>
+  <div class="chapter"><h3>Bab 3 — Procedure Text &amp; Penguasaan Menyeluruh</h3><div class="ch-sub">Pertemuan 9–16</div>
+    <div class="meeting"><span class="num">Pertemuan 9</span><a href="9.html" target="_blank" rel="noopener">Procedure Text: Definition and Purpose</a></div>
+    <div class="meeting"><span class="num">Pertemuan 10</span><a href="10.html" target="_blank" rel="noopener">Procedure Text: Generic Structure and Kinds</a></div>
+    <div class="meeting"><span class="num">Pertemuan 11</span><a href="11.html" target="_blank" rel="noopener">Procedure Text: Identifying Important Information in Procedure Texts</a></div>
+    <div class="meeting"><span class="num">Pertemuan 12</span><a href="12.html" target="_blank" rel="noopener">Procedure Text: Creating and Writing a Procedure Text</a></div>
+    <div class="meeting"><span class="num">Pertemuan 13</span><a href="13.html" target="_blank" rel="noopener">Text Analysis: Identifying Important Information in Descriptive, Narrative, and Procedure Texts</a></div>
+    <div class="meeting"><span class="num">Pertemuan 14</span><a href="14.html" target="_blank" rel="noopener">Text Comparison: Comparing the Purpose, Structure, and Language Features of the Three Text Types</a></div>
+    <div class="meeting"><span class="num">Pertemuan 15</span><a href="15.html" target="_blank" rel="noopener">Writing Practice: Creating Descriptive, Narrative, and Procedure Texts</a></div>
+    <div class="meeting exam"><span class="num">Pertemuan 16</span><a href="16.html" target="_blank" rel="noopener">UAS (Final Examination)</a></div>
+  </div>
+</div></section>
+<section style="background:#f1f5f9"><div class="container">
+  <span class="section-tag">Sorotan Materi</span><h2 class="section-title">Tiga Teks, Satu Keunggulan</h2>
+  <div class="hl-grid">
+    <div class="hl"><div class="ico">🏷️</div><h3>Descriptive Text</h3><p>Mendeskripsikan orang, tempat, dan benda dengan Simple Present Tense, adjective, dan identification–description.</p></div>
+    <div class="hl"><div class="ico">📖</div><h3>Narrative Text</h3><p>Menjelajahi story, moral lesson, dan Past Tense melalui legenda, fabel, dan cerita rakyat Nusantara.</p></div>
+    <div class="hl"><div class="ico">🍳</div><h3>Procedure Text</h3><p>Menguasai goal, materials, steps, imperative, dan sequencing words lewat resep, manual, dan panduan ibadah.</p></div>
+  </div>
+</div></section>
+<section id="testi"><div class="container">
+  <span class="section-tag">Testimoni</span><h2 class="section-title">Apa Kata Mereka?</h2>
+  <div class="testi-grid">
+    <div class="testi"><div class="stars">★★★★★</div><p>Awalnya saya bingung membedakan Descriptive, Narrative, dan Procedure Text. Setelah mengikuti alur 16 pertemuan di buku ini, akhirnya paham — apalagi latihan menulis di tiap pertemuannya!</p><div class="who">Ahmad Zaki<small>Santri ABI Center Islamic Boarding School</small></div></div>
+    <div class="testi"><div class="stars">★★★★★</div><p>Struktur materinya rapi dan konsisten dari kontrak pembelajaran sampai UAS. Saya jadikan panduan mengajar di kelas sekaligus bank soal UTS dan UAS. Sangat membantu!</p><div class="who">Nur Aini, S.Pd<small>Guru Bahasa Inggris</small></div></div>
+    <div class="testi"><div class="stars">★★★★★</div><p>Contoh-contohnya dekat dengan kehidupan sehari-hari santri, jadi belajar terasa relevan dan menyenangkan. Bahasanya sederhana tapi tidak menyederhanakan materi.</p><div class="who">Fatimah Az-Zahra<small>Siswa / Pembaca</small></div></div>
+  </div>
+</div></section>
+<section id="cta"><div class="container"><div class="cta">
+  <h2>📚 Dapatkan Buku Ini Sekarang!</h2>
+  <p>Pesan buku <i>Basic English: Descriptive, Narrative, and Procedure Text</i> dan mulai perjalanan menguasai tiga jenis teks utama Bahasa Inggris langsung dari ahlinya.</p>
+  <a href="mailto:poppyfauziah2906@gmail.com?subject=Pemesanan%20Buku%20Basic%20English" class="btn btn-primary">🛒 Pesan via Email / WhatsApp</a>
+  <a href="respon-pembaca.html" target="_blank" rel="noopener" class="btn btn-resp">💬 Kirim Respon &amp; Saran Pembaca</a>
+  <small>Tersedia versi cetak dan digital • Gratis ongkir untuk wilayah ABI Center dan sekitarnya</small>
+</div></div></section>
+<footer><div class="container">
+  <p>© 2026 Poppy Fauziah Syafitri, M.Pd — ABI Center Islamic Boarding School</p>
+  <p>📧 <a href="mailto:poppyfauziah2906@gmail.com">poppyfauziah2906@gmail.com</a> | <a href="respon-pembaca.html" target="_blank" rel="noopener">Respon Pembaca</a></p>
+  <p class="quote">"Learning a language is opening a window to the world — one lesson at a time."</p>
+</div></footer>
+<script>
+(function () {
+  const CONFIG = { bookCover: "cover-buku.png", authorPhoto: "photo-penulis.jpg" };
+  const cover = document.getElementById("book-cover");
+  const photo = document.getElementById("author-photo");
+  const placeholder = (label, w, h, color) =>
+    "data:image/svg+xml;utf8," + encodeURIComponent(
+      `<svg xmlns='http://www.w3.org/2000/svg' width='${w}' height='${h}'>
+        <rect width='100%' height='100%' fill='${color}'/>
+        <text x='50%' y='50%' fill='#ffffff' font-family='Arial' font-size='20' text-anchor='middle'>${label}</text>
+      </svg>`);
+  if (cover) cover.onerror = function(){ this.onerror=null; this.src = placeholder("Ganti: cover-buku.png", 400, 560, "#0f766e"); };
+  if (photo) photo.onerror = function(){ this.onerror=null; this.src = placeholder("photo-penulis.jpg", 300, 300, "#b45309"); };
+})();
+</script>
+</body>
+</html>
